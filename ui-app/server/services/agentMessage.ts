@@ -79,33 +79,51 @@ export async function createAgentMessage(
 		input.userId,
 		input.conversationId,
 	);
-	const req_prompt = config.agentPromptId
+	const instructions = config.agentPrompt ||
+		[config.agentSystemPrompt, config.agentSkillPrompt]
+			.filter(Boolean)
+			.join('\n\n');
+	const fileSearchTool = config.agentVectorStoreId
 		? {
-			id: config.agentPromptId, 
-			version: '4',
+			type: 'file_search' as const,
+			vector_store_ids: [config.agentVectorStoreId],
 		}
 		: undefined;
-	// const instructions = [config.agentSystemPrompt, config.agentSkillPrompt]
-	// 	.filter(Boolean)
-	// 	.join('\n\n');
-	const tools = config.agentVectorStoreId
-		? [{ type: 'file_search' as const, vector_store_ids: [config.agentVectorStoreId] }]
+	const skillTool = config.agentSkillId
+		? {
+			type: 'shell' as const,
+			environment: {
+				type: 'container_auto' as const,
+				skills: [
+					{
+						type: 'skill_reference' as const,
+						skill_id: config.agentSkillId,
+						...(config.agentSkillVersion
+							? { version: config.agentSkillVersion }
+							: {}),
+					},
+				],
+			},
+		}
 		: undefined;
+	const tools = [fileSearchTool, skillTool].filter(
+		(tool): tool is NonNullable<typeof tool> => Boolean(tool),
+	);
 
-
-	console.log('reg_promt', JSON.stringify(req_prompt))
-	console.log("tools", JSON.stringify(tools));
+	console.log('[agent] response configuration', JSON.stringify({
+		vectorStoreId: config.agentVectorStoreId,
+		skillId: config.agentSkillId,
+		skillVersion: config.agentSkillVersion,
+		hasInstructions: Boolean(instructions),
+	}));
 		
 	const response = await client.responses.create({
 		model: config.agentModel,
 		conversation: conversationId,
 		store: true,
-		// instructions:
-		// 	instructions ||
-		// 		'Sei un agente riflessivo. Rispondi in italiano e accompagna l\'utente con domande utili e rispettose.',
-		prompt: req_prompt,
+		instructions,
 		input: [{ role: 'user', content: input.message }],
-		tools,
+		tools: tools.length ? tools : undefined,
 		include: ['file_search_call.results'],
 	});
 

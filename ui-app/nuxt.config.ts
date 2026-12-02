@@ -26,10 +26,12 @@ export default defineNuxtConfig({
 		gridFsBucketName: process.env.GRIDFS_BUCKET_NAME || 'resourceBucket',
 		agentApiKey: process.env.OPENAI_API_KEY || '',
 		agentModel: process.env.OPENAI_MODEL || '',
+		agentPrompt: process.env.OPENAI_AGENT_PROMPT || '',
 		agentSystemPrompt: process.env.OPENAI_SYSTEM_PROMPT || '',
 		agentSkillPrompt: process.env.OPENAI_AGENT_SKILL_PROMPT || '',
 		agentVectorStoreId: process.env.OPENAI_VECTOR_STORE_ID || '',
-		agentPromptId: process.env.OPENAI_PROMPT_ID || '',
+		agentSkillId: process.env.OPENAI_SKILL_ID || '',
+		agentSkillVersion: process.env.OPENAI_SKILL_VERSION || '',
 		public: {
 			googleClientId: process.env.GOOGLE_CLIENT_ID || '',
 		},
