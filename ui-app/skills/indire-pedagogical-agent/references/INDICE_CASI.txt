@@ -1,0 +1,259 @@
+INDICE DERIVATO LEARNIS — non prova della validazione clinica/normativa. La parte pertinente al prototipo è il primo grado.
+# Legenda dei codici dei casi — Progetto «Dipendenze» (INDIRE)
+
+*A ogni codice corrisponde un caso preciso, con autore, titolo, file nella cartella FBK «SPG - Piattaforma» e posizione sulla piattaforma. I casi si citano con **autore e titolo**; il codice va solo tra parentesi, per esempio: Cordisco, «Uso problematico del digitale e ritiro relazionale…» (P18).*
+
+---
+
+## 1. Come leggere i codici
+
+| Codice | Che cosa indica | Quanti |
+|---|---|---|
+| **P01–P63** | Studi di caso degli autori INDIRE per la **secondaria di primo grado**, presenti sulla piattaforma (corso «Percorso dipendenze – Scuola Secondaria di I grado») | 63 |
+| **P64** | Codice tenuto libero per il secondo caso di Paola Alba («Disregolazione attentiva»), che risulta sulla piattaforma ma il cui file non è caricato | 0 (riservato) |
+| **S01–S56** | Studi di caso degli autori INDIRE per la **secondaria di secondo grado** | 56 |
+| **CASO-01…CASO-30** | I **30 casi scritti da Learnis** per il prototipo. Non sono casi degli autori INDIRE. | 30 |
+
+
+**Come sono stati assegnati i numeri.** P01–P45: in ordine alfabetico del nome del file (così li aveva numerati la prima analisi del 30 settembre). P46–P63: casi trovati sulla piattaforma il 10 ottobre e aggiunti dopo, in ordine di lezione. S01–S56: in ordine alfabetico del nome del file. Il numero quindi **non** indica il modulo.
+
+### Altre sigle che si incontrano nei materiali
+| Sigla | Significato |
+|---|---|
+| **G1–G4, G?** | Gravità della situazione **come è raccontata nel caso** (non è un punteggio clinico né un livello di urgenza). G1 = prevenzione, nessun danno descritto · G2 = difficoltà persistente con effetti a scuola o nelle relazioni · G3 = danno rilevante, più ambiti coinvolti o bisogno di uno specialista · G4 = danno grave o minaccia fisica già avvenuti nella storia · G? = informazioni insufficienti. Prima codifica, non validata. |
+| **O / I / D** | Che cosa il caso chiede soprattutto al docente: **O** osservare, **I** interpretare, **D** decidere o progettare. |
+| **REL, DIG, AR, OSS, SOS, COR, CUR** | Famiglie tematiche: Relazioni e inclusione · Digitale e azzardo · Apprendimento e regolazione · Osservazione e rete · Sostanze · Corpo e tutela · Curricolo, progetti e istituto. |
+| **L0–L4** (solo casi Learnis) | Livello di risposta: L0 osservare e monitorare · L1 dialogo con l'alunno · L2 condivisione con coordinatore, consiglio di classe, referente · L3 coinvolgimento di famiglia e servizi tramite il dirigente · L4 situazione-soglia con obblighi di segnalazione. |
+| **A–E** (solo casi Learnis) | Tipo didattico: A segnale ambiguo · B situazione innocua che sembra un allarme · C situazione che si conferma nel tempo · D caso-soglia (reato o pericolo) · E problema minimizzato. |
+| **[FONTE] / [INFERENZA] / [PROPOSTA] / [DA VERIFICARE] / [deduzione]** | Nei documenti di lavoro: [FONTE] = lo dice il materiale; [INFERENZA] o [deduzione] = lettura di chi ha analizzato; [PROPOSTA] = scelta progettuale di Learnis; [DA VERIFICARE] = mancano dati. |
+
+---
+
+## 2. Lezioni della piattaforma — primo grado
+
+Corso: https://dipendenze.indire.it/course/view.php?id=46. Ogni lezione è una pagina con dentro una o più sotto-lezioni d'autore; ogni sotto-lezione ha materiale di studio, slide, video (senza trascrizione), due studi di caso e bibliografia. Indirizzo di ogni lezione: `https://dipendenze.indire.it/mod/page/view.php?id=` + numero della pagina.
+
+Nella cartella FBK «SPG - Piattaforma» i file di ogni lezione si chiamano `ModuloN_LezioneX-Y[-Z]_Tipo[n].pdf`, con Tipo = Materiale, Guida, Slide, Bibliografia o Caso. La colonna «File FBK» dà il prefisso; i file di ogni autore sono nelle righe «File FBK» dei file CONSULTAZIONE_M1…M6.
+
+| Lezione | Pagina | Titolo | Autori | File FBK |
+|---|---|---|---|---|
+| **Modulo 1** | | **Il Curriculum europeo di prevenzione (EUPC)** | | |
+| 1.1 | 2791 | Principi fondamentali dell'EUPC | Vanessa Palmiero (normativa), Giampaolo Cervone | Modulo1_Lezione1-1_* |
+| 1.2 | 2792 | Le aree di intervento del Curriculum EUPC | Vanessa Palmiero (documenti), Floriana Anna Maria Filippone | Modulo1_Lezione1-2_* |
+| 1.3 | 2793 | Il ruolo dei docenti e del personale ATA nella prevenzione | Vanessa Palmiero (contributi), Lia Parente | Modulo1_Lezione1-3_* |
+| **Modulo 2** | | **Comprendere le dipendenze: fattori di rischio e segnali precoci** | | |
+| 2.1 | 2794 | Dipendenze: definizioni, epidemiologia, classificazione | Francesca Alice Latorre, Concetta Russo | Modulo2_Lezione2-1_* |
+| 2.2 | 2803 | Fattori di rischio multidimensionali | Gian Luca Arcomano | Modulo2_Lezione2-2_* |
+| 2.3 | 2806 | Segnali precoci di dipendenza da sostanze | Caterina Caruso | Modulo2_Lezione2-3_* |
+| 2.4 | 2809 | Segnali precoci: smartphone e gioco d'azzardo | Emanuela Caracuzzo | Modulo2_Lezione2-4_* |
+| **Modulo 3** | | **Strumenti educativi e relazionali per la prevenzione** | | |
+| 3.1 | 2795 | La relazione docente-studente nella prevenzione | Giovanni Battista D'Aloia | Modulo3_Lezione3-1_* |
+| 3.2 | 2796 | Life skills secondo l'OMS | Maurizio Ardagna (3.2.1), Liliana D'Avanzo (3.2.2), Ilaria Masselli (3.2.3), Alba Mussini (3.2.4), Giulia Lombardo | Modulo3_Lezione3-2-1 … 3-2-6_* |
+| 3.3 | 2797 | Benessere psicofisico, autostima, autoefficacia | Luisa Manosperti | Modulo3_Lezione3-3_* |
+| 3.4 | 2798 | Educazione tra pari e attività extracurricolari | Veronica Polese | Modulo3_Lezione3-4_* |
+| **Modulo 4** | | **Dinamiche psicologiche e sociali del disagio giovanile** | | |
+| 4.1 | 2799 | Adolescenza: neurosviluppo, compiti evolutivi, sfide e vulnerabilità psicologiche | Simona Mastroianni | Modulo4_Lezione4-1_* |
+| 4.2 | 2800 | Bullismo e cyberbullismo, ritiro sociale, ansia, depressione, disturbi alimentari | Maria Maddalena Alvau | Modulo4_Lezione4-2_* |
+| 4.3 | 2801 | Disagio giovanile, fattori di stress e rischio di dipendenze: modelli teorici e dati di ricerca | Isabella Cordisco | Modulo4_Lezione4-3_* |
+| 4.4 | 2802 | Il ruolo della scuola nel riconoscimento precoce | Simona Pinto | Modulo4_Lezione4-4_* |
+| **Modulo 5** | | **Collaborazione con famiglie, servizi territoriali e comunità educanti** | | |
+| 5.1 | 2804 | Il patto di corresponsabilità educativa: fondamenti normativi e strategie di attuazione | Chiara Pastore | Modulo5_Lezione5-1_* |
+| 5.2 | 2805 | Coinvolgimento e supporto alle famiglie: colloqui motivazionali, gruppi di discussione, sensibilizzazione | Lucrezia Scotellaro | Modulo5_Lezione5-2_* |
+| 5.3 | 2807 | Servizi territoriali (Ser.D., consultori, servizi sociali, CSM): percorsi di invio e collaborazione | Antonella Rotella | Modulo5_Lezione5-3_* |
+| 5.4 | 2808 | Rete di supporto con la comunità educante (Terzo settore, volontariato, enti locali, forze dell'ordine) | Marta Mazzoni | Modulo5_Lezione5-4_* |
+| **Modulo 6** | | **Strategie didattiche e comunicative in contesti a rischio** | | |
+| 6.1 | 2810 | Metodologie didattiche attive e partecipative | Sabrina Galasso (6.1.1), Luca Mucciarone (6.1.2), Tommaso Neri (6.1.3), Giuseppe Grassi (6.1.4), Simone Consegnati | Modulo6_Lezione6-1-1 … 6-1-5_* |
+| 6.2 | 2811 | Comunicazione non violenta, ascolto attivo, gestione dei conflitti | Paola Alba (6.2.1), Renata Corrente (6.2.2), Daniela Marzano (6.2.3), Anna Maria Carbone (6.2.4) | Modulo6_Lezione6-2-1 … 6-2-4_* |
+| 6.3 | 2812 | Emergenza e rischio in classe: protocolli, de-escalation, primo soccorso psicologico | Daniela Celestino (6.3.1), Francesca Gori (6.3.2) | Modulo6_Lezione6-3-1 … 6-3-2_* |
+| 6.4 | 2813 | Ambiente inclusivo, sicuro e protettivo: politiche e regolamenti | Giuseppina Calenda (6.4.1), Valeria Prozzillo (6.4.2), Vanessa Palmiero (6.4.3) | Modulo6_Lezione6-4-1 … 6-4-3_* |
+
+*Palmiero, Russo, Lombardo, Grassi, Consegnati e Carbone non hanno studi di caso propri.*
+
+---
+
+## 3. Casi del primo grado (P01–P63)
+
+*Modulo e lezione sono letti dalla piattaforma. Nella colonna «Note» ci sono solo le decisioni già prese su come usare il caso. La colonna «File FBK» è stata controllata il 29/11/2026 aprendo ogni PDF della cartella «SPG - Piattaforma» (autore e titolo).*
+
+| Codice | Autore | Titolo | File FBK («SPG - Piattaforma») | Mod. | Lez. | Note |
+|---|---|---|---|---|---|---|
+| P01 | Paola Alba | «Conflitto tra pari e dinamiche di escalation nella scuola secondaria di primo grado» | Modulo6_Lezione6-2-1_Caso2.pdf | 6 | 6.2.1 | Secondo caso di Alba («Disregolazione attentiva») non caricato sulla piattaforma: se arriva, prende il codice P64. |
+| P02 | Maria Maddalena Alvau | «Quando il bullismo entra nelle nostre classi: come riconoscerlo» | Modulo4_Lezione4-2_Caso2.pdf | 4 | 4.2 |  |
+| P03 | Maria Maddalena Alvau | «Celeste, i suoi sogni e una diagnosi di disturbo della nutrizione e dell’alimentazione» | Modulo4_Lezione4-2_Caso1.pdf | 4 | 4.2 |  |
+| P04 | Gian Luca Arcomano | «Di chi è la disattenzione?» | Modulo2_Lezione2-2_Caso2.pdf | 2 | 2.2 |  |
+| P05 | Gian Luca Arcomano | «Carla e l’abuso di alcol: un problema personale, familiare, della scuola o della comunità?» | Modulo2_Lezione2-2_Caso1.pdf | 2 | 2.2 |  |
+| P06 | Maurizio Ardagna | «Comunicare per includere» | Modulo3_Lezione3-2-1_Caso2.pdf | 3 | 3.2.1 |  |
+| P07 | Maurizio Ardagna | «L’errore che blocca l’apprendimento» | Modulo3_Lezione3-2-1_Caso1.pdf | 3 | 3.2.1 |  |
+| P08 | Giuseppina Calenda | «Accogliere e includere: il percorso di una studentessa neoarrivata tra partecipazione, appartenenza e successo formativo» | Modulo6_Lezione6-4-1_Caso2.pdf | 6 | 6.4.1 |  |
+| P09 | Giuseppina Calenda | «Quando il gruppo esclude: riconoscere e prevenire il bullismo relazionale nella scuola secondaria di primo grado» | Modulo6_Lezione6-4-1_Caso1.pdf | 6 | 6.4.1 |  |
+| P10 | Emanuela Caracuzzo | «Quando lo smartphone diventa indispensabile: riconoscere i segnali precoci di rischio in adolescenza» | Modulo2_Lezione2-4_Caso1.pdf | 2 | 2.4 |  |
+| P11 | Emanuela Caracuzzo | «Le prime scommesse tra amici: riconoscere precocemente i fattori di rischio» | Modulo2_Lezione2-4_Caso2.pdf | 2 | 2.4 |  |
+| P12 | Caterina Caruso | «La libertà senza bussola: Erica e l’incontro con le sostanze» | Modulo2_Lezione2-3_Caso2.pdf | 2 | 2.3 |  |
+| P13 | Caterina Caruso | «Marco e il silenzio che grida: esclusione sociale e percorso verso le sostanze» | Modulo2_Lezione2-3_Caso1.pdf | 2 | 2.3 |  |
+| P14 | Daniela Celestino | «Quando la frustrazione diventa rabbia: gestione di una crisi comportamentale durante una verifica» | Modulo6_Lezione6-3-1_Caso1.pdf | 6 | 6.3.1 |  |
+| P15 | Daniela Celestino | «Oltre lo schermo: riconoscere e gestire un episodio di esclusione sociale e cyberbullismo» | Modulo6_Lezione6-3-1_Caso2.pdf | 6 | 6.3.1 |  |
+| P16 | Giampaolo Cervone | «La sfida online, pressione dei pari, responsabilità digitale e prevenzione educativa nella scuola secondaria di primo grado» | Modulo1_Lezione1-1_Caso1.pdf | 1 | 1.1 |  |
+| P17 | Giampaolo Cervone | «Il gruppo che esclude: riconoscere e prevenire le dinamiche di isolamento nella scuola secondaria di primo grado» | Modulo1_Lezione1-1_Caso2.pdf | 1 | 1.1 |  |
+| P18 | Isabella Cordisco | «Uso problematico del digitale e ritiro relazionale: intervento sul singolo studente nella scuola secondaria di I grado» | Modulo4_Lezione4-3_Caso1.pdf | 4 | 4.3 | **Caso scelto per il test del prototipo.** |
+| P19 | Isabella Cordisco | «Dal clima di classe fragile alla prevenzione dei comportamenti a rischio nella secondaria di I grado» | Modulo4_Lezione4-3_Caso2.pdf | 4 | 4.3 |  |
+| P20 | Giovanni Battista D'Aloia | «La rabbia di Marco: l’aggressività come richiesta d’aiuto» | Modulo3_Lezione3-1_Caso2.pdf | 3 | 3.1 |  |
+| P21 | Giovanni Battista D'Aloia | «L’invisibilità di Sofia: il ritiro sociale in preadolescenza» | Modulo3_Lezione3-1_Caso1.pdf | 3 | 3.1 |  |
+| P22 | Floriana Anna Maria Filippone | «Vedere oltre lo sguardo, sentire oltre l’ascolto, per sviluppare l’empatia nelle relazioni quotidiane» | Modulo1_Lezione1-2_Caso1.pdf | 1 | 1.2 | Esito già raccontato; usare con cautela. |
+| P23 | Floriana Anna Maria Filippone | «Quando l’integrazione passa attraverso i fumetti» | Modulo1_Lezione1-2_Caso2.pdf | 1 | 1.2 | Esito già raccontato; contiene uno stereotipo dell'autrice da non riusare. |
+| P24 | Sabrina Galasso | «Diego e il sapere che non trova più casa» | Modulo6_Lezione6-1-1_Caso1.pdf | 6 | 6.1.1 |  |
+| P25 | Sabrina Galasso | «Alessia: quando il riconoscimento diventa una necessità» | Modulo6_Lezione6-1-1_Caso2.pdf | 6 | 6.1.1 |  |
+| P26 | Francesca Alice Latorre | «Marco, 13 anni: quando lo smartphone diventa una gabbia» | Modulo2_Lezione2-1_Caso.pdf | 2 | 2.1 |  |
+| P27 | Francesca Alice Latorre | «Luca, 12 anni: gratta e vinci, monete virtuali e la soglia del gioco d’azzardo» | NON PRESENTE nella cartella SPG | 2 | 2.1 |  |
+| P28 | Luisa Manosperti | «Il crollo silente di Luca: autostima fragile calo di rendimento e ritiro improvviso.» | Modulo3_Lezione3-3_Caso1.pdf | 3 | 3.3 |  |
+| P29 | Luisa Manosperti | «Sofia e il silenzio: segnali di bassa autostima grave e possibile autolesionismo» | Modulo3_Lezione3-3_Caso2.pdf | 3 | 3.3 |  |
+| P30 | Simona Mastroianni | «Registro elettronico: quando il controllo ostacola il processo evolutivo di separazione-individuazione dalle figure genitoriali» | Modulo4_Lezione4-1_Caso1.pdf | 4 | 4.1 |  |
+| P31 | Simona Mastroianni | «Ma stavamo solo scherzando» | Modulo4_Lezione4-1_Caso2.pdf | 4 | 4.1 |  |
+| P32 | Marta Mazzoni | «Quando il disagio non fa rumore: riconoscere i segnali attraverso la comunità educante» | Modulo5_Lezione5-4_Caso1.pdf | 5 | 5.4 |  |
+| P33 | Marta Mazzoni | «Dalla segnalazione alla rete: costruire un'alleanza educativa per prevenire la dispersione scolastica» | Modulo5_Lezione5-4_Caso2.pdf | 5 | 5.4 |  |
+| P34 | Lia Parente | «Quando il cambiamento diventa un segnale: il ruolo della comunità scolastica nell'osservazione precoce» | Modulo1_Lezione1-3_Caso1.pdf | 1 | 1.3 |  |
+| P35 | Lia Parente | «Osservare oltre l'aula: il contributo del personale ATA nella prevenzione del disagio scolastico» | Modulo1_Lezione1-3_Caso2.pdf | 1 | 1.3 |  |
+| P36 | Chiara Pastore | «Le prime assenze sospette» | Modulo5_Lezione5-1_Caso1.pdf | 5 | 5.1 |  |
+| P37 | Chiara Pastore | «Il gruppo WhatsApp della classe» | Modulo5_Lezione5-1_Caso2.pdf | 5 | 5.1 |  |
+| P38 | Simona Pinto | «Integrazione del Social-Emotional Learning (SEL) in Educazione Civica nella scuola secondaria di primo grado» | Modulo4_Lezione4-4_Caso1.pdf | 4 | 4.4 |  |
+| P39 | Simona Pinto | «Peer Education come strategia di prevenzione del bullismo nella scuola secondaria di primo grado» | Modulo4_Lezione4-4_Caso2.pdf | 4 | 4.4 |  |
+| P40 | Veronica Polese | «Il Circle Time nella Peer Education» | Modulo3_Lezione3-4_Caso1.pdf | 3 | 3.4 | Ambientato nella scuola primaria (anomalia già chiarita). |
+| P41 | Veronica Polese | «La storia di Giada» | Modulo3_Lezione3-4_Caso2.pdf | 3 | 3.4 |  |
+| P42 | Antonella Rotella | «Il “rifugio digitale” di Marco» | Modulo5_Lezione5-3_Caso1.pdf | 5 | 5.3 | Usato come **esempio negativo** (in coppia con P18). |
+| P43 | Antonella Rotella | «L’impatto della pornografia online sulla scoperta della sessualità in preadolescenza» | Modulo5_Lezione5-3_Caso2.pdf | 5 | 5.3 | Gravità non valutabile (G?): **fuori campione**. |
+| P44 | Lucrezia Scotellaro | «Il Caso di Elena. Tra scuola e casa, chi ti ascolta davvero?» | Modulo5_Lezione5-2_Caso2.pdf | 5 | 5.2 |  |
+| P45 | Lucrezia Scotellaro | «Il Caso di Marco. Una storia di collaborazione» | Modulo5_Lezione5-2_Caso1.pdf | 5 | 5.2 |  |
+| P46 | Liliana D'Avanzo | «Il dolore dietro la maschera del bullismo» | Modulo3_Lezione3-2-2_Caso1.pdf | 3 | 3.2.2 |  |
+| P47 | Liliana D'Avanzo | «Identità in fumo: dipendenza relazionale e drop-out in adolescenza» | Modulo3_Lezione3-2-2_Caso2.pdf | 3 | 3.2.2 |  |
+| P48 | Ilaria Masselli | «Valorizzare le persone "invisibili" nel gruppo classe…» (titolo abbreviato) | Modulo3_Lezione3-2-3_Caso1.pdf | 3 | 3.2.3 |  |
+| P49 | Ilaria Masselli | «Smontare la maschera del prevaricatore…» (titolo abbreviato) | Modulo3_Lezione3-2-3_Caso2.pdf | 3 | 3.2.3 |  |
+| P50 | Alba Mussini | «Complicità invisibili» | Modulo3_Lezione3-2-4_Caso1.pdf | 3 | 3.2.4 | Raccontato dal punto di vista di una studentessa: non si riscrive. |
+| P51 | Alba Mussini | «La mostra fotografica» | Modulo3_Lezione3-2-4_Caso2.pdf | 3 | 3.2.4 | Raccontato dal punto di vista dei compagni: non si riscrive. |
+| P52 | Luca Mucciarone | «Il ragazzo invisibile: isolamento sociale e disagio silenzioso in una classe seconda media» | Modulo6_Lezione6-1-2_Caso1.pdf | 6 | 6.1.2 |  |
+| P53 | Luca Mucciarone | «"Tutti lo fanno": pressione del gruppo e primo consumo di sostanze in una classe prima media» | Modulo6_Lezione6-1-2_Caso2.pdf | 6 | 6.1.2 |  |
+| P54 | Tommaso Neri | «Sempre connessi» | Modulo6_Lezione6-1-3_Caso1.pdf | 6 | 6.1.3 |  |
+| P55 | Tommaso Neri | «Il mito della sigaretta elettronica» | Modulo6_Lezione6-1-3_Caso2.pdf | 6 | 6.1.3 |  |
+| P56 | Renata Corrente | «Il ragazzo che interrompe sempre» | Modulo6_Lezione6-2-2_Caso1.pdf | 6 | 6.2.2 |  |
+| P57 | Renata Corrente | «Tra silenzi e scatti improvvisi» | Modulo6_Lezione6-2-2_Caso2.pdf | 6 | 6.2.2 |  |
+| P58 | Daniela Marzano | «Ancora una partita» | Modulo6_Lezione6-2-3_Caso1.pdf | 6 | 6.2.3 |  |
+| P59 | Daniela Marzano | «Fuori dal gruppo» | Modulo6_Lezione6-2-3_Caso2.pdf | 6 | 6.2.3 | In parte dal punto di vista dei compagni: si tiene. |
+| P60 | Francesca Gori | «Fumo nei bagni di una scuola media» | Modulo6_Lezione6-3-2_Caso1.pdf | 6 | 6.3.2 |  |
+| P61 | Francesca Gori | «Spaccio di droga nell'ora di ricreazione» | Modulo6_Lezione6-3-2_Caso2.pdf | 6 | 6.3.2 | Gravità non valutabile (G?): **fuori campione**. |
+| P62 | Valeria Prozzillo | «Le parole che escludono» | Modulo6_Lezione6-4-2_Caso1.pdf | 6 | 6.4.2 |  |
+| P63 | Valeria Prozzillo | «La scuola che non si vede: analisi situazionale e clima come fattore di protezione» | Modulo6_Lezione6-4-2_Caso2.pdf | 6 | 6.4.2 |  |
+
+---
+
+## 4. Casi del secondo grado (S01–S56)
+
+*Il collegamento di questi casi a moduli e lezioni del corso di secondo grado **non è ancora stato ricostruito** dalla piattaforma. La colonna «Lezione dell'autore nel primo grado» serve solo a orientarsi (gli autori sono gli stessi) e va verificata.*
+
+*La colonna «File PDF» riporta il nome originale. I file del secondo grado sono nella cartella FBK «SSG - Piattaforma»: le corrispondenze con quei nomi non sono ancora state controllate.*
+
+*Nella cartella di partenza c'erano 60 file: quattro erano copie identiche (Celestino 3 e 4, Mastroianni 1 e 2, con «(1)» nel nome) e non sono stati contati.*
+
+| Codice | Autore | Titolo | File PDF | Lezione dell'autore nel primo grado | Note |
+|---|---|---|---|---|---|
+| S01 | Paola Alba | «Demotivazione scolastica e ritiro dalla partecipazione nella scuola secondaria di secondo grado» | Alba_studio_di_caso_1_Secondo grado.pdf | 6.2.1 |  |
+| S02 | Paola Alba | «Oltre l'opposizione: la ricomposizione dell'alleanza educativa in una classe quarta» | Alba_studio_di_caso_2_Secondo grado.pdf | 6.2.1 |  |
+| S03 | Maria Maddalena Alvau | «Dal disagio psicologico al disagio scolastico» | Alvau_Caso di studio 1_Secondaria di II grado.pdf | 4.2 |  |
+| S04 | Maria Maddalena Alvau | «Il ritiro scolastico volontario: quando il disagio interrompe un progetto di vita» | Alvau_Caso di studio 4 Secondaria di II grado.pdf | 4.2 | Unico caso del secondo grado sul bullismo. |
+| S05 | Gian Luca Arcomano | «Internet gaming disorder (IGD) e Disturbo da uso di sostanze in due fratelli» | Arcomano_Caso di studio_secondo grado 1.pdf | 2.2 |  |
+| S06 | Gian Luca Arcomano | «La polidipendenza di Zeno» | Arcomano_Caso di studio_secondo grado 2.pdf | 2.2 |  |
+| S07 | Maurizio Ardagna | «Pensiero critico nell'era dei social media: contrastare il sovraccarico cognitivo» | Ardagna studio di caso 3_secondo grado.pdf | 3.2.1 |  |
+| S08 | Maurizio Ardagna | «Costruire resilienza dopo un insuccesso scolastico: ripensare l'autoefficacia.» | Ardagna studio di caso 4_secondo grado (1).pdf | 3.2.1 |  |
+| S09 | Giuseppina Calenda | «Quando l'isolamento diventa un segnale: promuovere inclusione e benessere in un adolescente a rischio di esclusione sociale» | Calenda_Caso di studio1_Secondo grado EM.pdf | 6.4.1 |  |
+| S10 | Giuseppina Calenda | «Tra connessione e disconnessione: uso problematico dei social media e progressivo disinvestimento scolastico» | Calenda_CasoStudio2_Secondo grado EM.pdf | 6.4.1 |  |
+| S11 | Emanuela Caracuzzo | «Scommesse online e vulnerabilità adolescenziale: riconoscere i segnali di rischio e promuovere la prevenzione» | Caracuzzo_CasoStudio_04_SecondoGrado.pdf | 2.4 |  |
+| S12 | Emanuela Caracuzzo | «Tra social media e relazioni online: promuovere un uso consapevole delle tecnologie digitali» | Caracuzzo_CasoStudio_2_SecondoGrado.pdf | 2.4 |  |
+| S13 | Caterina Caruso | «Alessio e la maschera della simpatia: dipendenza da sostanze e depressione nascosta» | Caruso_studio_di_caso_3_Secondo grado.pdf | 2.3 |  |
+| S14 | Caterina Caruso | «Sofia e il bicchiere dell'appartenenza: alcol, conformità e identità fragile» | Caruso_studio_di_caso_4_secondo grado.pdf | 2.3 |  |
+| S15 | Daniela Celestino | «Quando il trauma entra in classe: sostenere uno studente dopo un evento critico» | Celestino_studio_di_caso_3_secondo_grado.pdf | 6.3.1 |  |
+| S16 | Daniela Celestino | «Segnali da non ignorare: la gestione di una situazione di rischio legata al possibile consumo di sostanze» | Celestino_studio_di_caso_4_secondo_grado.pdf | 6.3.1 |  |
+| S17 | Giampaolo Cervone | «Alcol, adolescenti e pressione del gruppo: sviluppare pensiero critico, decisione e protezione nei contesti sociali» | Cervone_Caso_di_studio_3_secondo_grado_corretto.pdf | 1.1 |  |
+| S18 | Giampaolo Cervone | «Peer education e prevenzione a scuola: partecipazione studentesca, responsabilità adulta e qualità dei messaggi» | Cervone_Caso_di_studio_4_Secondo_grado_corretto.pdf | 1.1 |  |
+| S19 | Isabella Cordisco | «Stress da prestazione e uso improprio di farmaci o sostanze: intervento sul singolo studente nella scuola secondaria di II grado» | Cordisco_Caso_di_studio_3_Secondo_grado.pdf | 4.3 |  |
+| S20 | Isabella Cordisco | «Dalla prevenzione episodica alla rete d'istituto: dipendenze, digitale e comportamenti a rischio nella secondaria di II grado» | Cordisco_Caso_di_studio_4_Secondo_grado.pdf | 4.3 |  |
+| S21 | Renata Corrente | «Quando le parole non bastano» | Corrente_Caso di studio_secondo grado_1.pdf | 6.2.2 | Gravità non valutabile (G?). |
+| S22 | Renata Corrente | «Le parole che non passano» | Corrente_Caso di studio_secondo grado_2.pdf | 6.2.2 |  |
+| S23 | Giovanni Battista D'Aloia | «La pressione su Luca: l'ansia da prestazione e il rischio chimico» | Daloia_Caso_di_studio_secondo_grado_1.pdf | 3.1 |  |
+| S24 | Giovanni Battista D'Aloia | «La fuga di Elena: disinvestimento e dipendenza digitale» | Daloia_caso_di_studio_secondo_grado_2.pdf | 3.1 |  |
+| S25 | Floriana Anna Maria Filippone | «A scuola… per sport!» | Filippone_Caso di studio_secondo grado_n.1.pdf | 1.2 |  |
+| S26 | Floriana Anna Maria Filippone | «La distanza tra uguaglianza ed equità» | Filippone_Caso di studio_Secondo grado_n.2.pdf | 1.2 |  |
+| S27 | Francesca Gori | «Sorpreso a fumare aggredisce la Collaboratrice scolastica che lo rimprovera» | Gori_studio_di_caso_1_secondo_grado.pdf | 6.3.2 |  |
+| S28 | Francesca Gori | «Studente fuma uno spinello prima di entrare a scuola, poi si sente male in classe» | Gori_studio_di_caso_2_secondo_grado.pdf | 6.3.2 |  |
+| S29 | Francesca Alice Latorre | «Elena, 16 anni: cannabis, rendimento scolastico e il silenzio dei compagni» | Latorre_Studio_di_caso_3_secondo_grado_REV.pdf | 2.1 |  |
+| S30 | Francesca Alice Latorre | «Davide, 17 anni: energy drink, farmaci da banco e il mito della performance scolastica» | Latorre_Studio_di_caso_4.pdf | 2.1 |  |
+| S31 | Luisa Manosperti | «Marco e l'ansia da prestazione: perfezionismo e pressione familiare in una classe di liceo scientifico» | ManospertiCasodiStudio3_secondo grado.pdf | 3.3 |  |
+| S32 | Luisa Manosperti | «Yasmine tra due mondi: crisi identitaria, esclusione e autostima in un contesto migratorio» | ManospertiCasodiStudio4_secondo grado.pdf | 3.3 |  |
+| S33 | Daniela Marzano | «Era solo una storia» | Marzano_studio_di_caso_3_secondo_grado.pdf | 6.2.3 | Punto di vista dei compagni: non si riscrive. |
+| S34 | Daniela Marzano | «Tanto sono solo due euro» | Marzano_studio_di_caso_4_secondo_grado.pdf | 6.2.3 | Punto di vista dei compagni: non si riscrive. |
+| S35 | Simona Mastroianni | «Quando il Disturbo Specifico di Apprendimento diventa una ferita identitaria: l'intreccio tra DSA, costruzione del sé e compiti di sviluppo» | Mastroianni_Caso_di_studio2_secondo_grado_REV.pdf | 4.1 |  |
+| S36 | Simona Mastroianni | «Per non rimanere intrappolati nella rete: costruire un'identità digitale consapevole» | Mastroianni_Caso_di_studio_1_secondo_grado_REV (1).pdf | 4.1 |  |
+| S37 | Marta Mazzoni | «Costruire una rete di comunità per prevenire il disagio e le dipendenze comportamentali in adolescenza» | Mazzoni_Studio_di_caso_Secondo grado3_.pdf | 5.4 |  |
+| S38 | Marta Mazzoni | «Dal ritiro sociale alla partecipazione: un percorso di comunità educante attraverso gli Interventi Assistiti con gli Animali» | Mazzoni_Studio_di_caso_Secondo grado_4_.pdf | 5.4 |  |
+| S39 | Luca Mucciarone | «Sempre connesso, mai presente: dipendenze digitali e disagio relazionale in una classe quinta» | Mucciarone_studio_di_caso_1_secondo_grado_corretto.pdf | 6.1.2 |  |
+| S40 | Luca Mucciarone | «La festa del sabato sera: alcol, gruppo dei pari e primo intervento scolastico» | Mucciarone_studio_di_caso_2_secondo_grado_corretto.pdf | 6.1.2 |  |
+| S41 | Tommaso Neri | «Il sabato sera» | Neri_Caso di studio_1_secondo grado.pdf | 6.1.3 |  |
+| S42 | Tommaso Neri | «Prestazioni e pressioni» | Neri_Caso di studio_2_secondo grado.pdf | 6.1.3 |  |
+| S43 | Lia Parente | «Quando il disagio non ha un volto: riconoscere i segnali di rischio in un gruppo classe» | Parente_Caso_di_studio_secondo_grado_1.pdf | 1.3 |  |
+| S44 | Lia Parente | «Dall'episodio alla strategia: costruire una risposta organizzativa alla prevenzione (titolo ricomposto dal testo)» | Parente_Caso_di_studio_secondo_grado_2.pdf | 1.3 |  |
+| S45 | Chiara Pastore | «La festa di fine anno» | Pastore_Caso_di_studio3_secondo grado_.pdf | 5.1 |  |
+| S46 | Chiara Pastore | «Il viaggio d'istruzione» | Pastore_Caso_di_studio4_secondo grado_.pdf | 5.1 |  |
+| S47 | Simona Pinto | «Mentoring Verticale per la prevenzione della dispersione scolastica nella scuola secondaria di secondo grado» | Pinto_Caso di studio_SecondoGrado_1.pdf | 4.4 |  |
+| S48 | Simona Pinto | «Laboratorio SEL per relazioni consapevoli e prevenzione della violenza di genere» | Pinto_Caso di studio_SecondoGrado_2.pdf | 4.4 |  |
+| S49 | Veronica Polese | «Il Circle Time nella Peer Education» | Polese_Caso di studio_1_Secondo grado.pdf | 3.4 |  |
+| S50 | Veronica Polese | «La solitudine invisibile tra gli adolescenti» | Polese_Caso di studio_2_Secondo grado.pdf | 3.4 |  |
+| S51 | Valeria Prozzillo | «Quando la regola esclude: il regolamento d'Istituto tra paradigma punitivo e riparativo» | Prozzillo_Caso_studio_secondaria II grado_1 (1).pdf | 6.4.2 |  |
+| S52 | Valeria Prozzillo | «Sostenibilità delle pratiche inclusive e leadership distribuita» | Prozzillo_Caso_studio_secondaria II grado_2.pdf | 6.4.2 |  |
+| S53 | Antonella Rotella | «Francesca e le barriere» | Rotella_Caso di studio_1_secondo grado (2).pdf | 5.3 |  |
+| S54 | Antonella Rotella | «Dai primi spritz al binge drinking: la trappola del weekend nei giovani» | Rotella_Caso di studio_2_secondo grado (1).pdf | 5.3 |  |
+| S55 | Lucrezia Scotellaro | «Il Caso di Matteo: quando la rabbia diventa linguaggio» | Scotellaro_Caso_di_studio_4_secondo grado.pdf | 5.2 |  |
+| S56 | Lucrezia Scotellaro | «Il Caso di Sofia: tra aspettative familiari e identità personale» | Scotellaro_studio_di_caso_2_secondo grado (1).pdf | 5.2 |  |
+
+---
+
+## 5. I 30 casi scritti da Learnis (CASO-01…CASO-30)
+
+*Casi originali Learnis, costruiti incrociando quanto un fenomeno è comune, quanto è grave e quanto allena il ragionamento. Non riscrivono i casi degli autori INDIRE. Il CASO-16 («Marco») è la scheda-modello già portata nella struttura del Doc 1 §5.2.*
+
+| Codice | Ambito | Situazione | Ordine di scuola | Livello | Tipo |
+|---|---|---|---|---|---|
+| CASO-01 | Bullismo/cyberbullismo | Bullismo relazionale (esclusione) | I grado | L1 | A |
+| CASO-02 | Bullismo/cyberbullismo | Cyberbullismo (chat di classe) | II grado | L2 | C |
+| CASO-03 | Bullismo/cyberbullismo | Bullismo fisico ricorrente | I grado | L2 | E |
+| CASO-04 | Bullismo/cyberbullismo | Vittima che si isola | II grado | L1 | A |
+| CASO-05 | Bullismo/cyberbullismo | Cyberbullismo, diffusione di immagini | II grado | L4 | D |
+| CASO-06 | Bullismo/cyberbullismo | “Bullo” a sua volta fragile | I grado | L2 | A |
+| CASO-07 | Bullismo/cyberbullismo | Episodio isolato riferito da terzi | I grado | L0 | B |
+| CASO-08 | Sostanze | Alcol (segni dopo la pausa) | II grado | L1 | A |
+| CASO-09 | Sostanze | Cannabis (sonnolenza, calo) | II grado | L2 | A |
+| CASO-10 | Sostanze | Nicotina / e-cig in classe | I/II grado | L1 | B |
+| CASO-11 | Sostanze | Psicofarmaci senza prescrizione | II grado | L2 | A |
+| CASO-12 | Sostanze | Indizi di spaccio | II grado | L4 | D |
+| CASO-13 | Sostanze | Studente alterato / rischio acuto | II grado | L4 | D |
+| CASO-14 | Sostanze | Uso “ricreativo” normalizzato | II grado | L1 | E |
+| CASO-15 | Dipendenze comportamentali | Azzardo online / scommesse | II grado | L2 | A |
+| CASO-16 | Dipendenze comportamentali | Social di notte (calo sonno e rendimento) | I/II grado | L1 | A |
+| CASO-17 | Dipendenze comportamentali | Gaming intensivo / ritiro dalle attività | I grado | L1 | A |
+| CASO-18 | Dipendenze comportamentali | Ansia da separazione dallo smartphone | I grado | L0 | B |
+| CASO-19 | Dipendenze comportamentali | Azzardo con debiti / richieste di soldi | II grado | L3 | C |
+| CASO-20 | Dipendenze comportamentali | Uso problematico come sintomo | II grado | L2 | A |
+| CASO-21 | Dipendenze comportamentali | Challenge online rischiose | I grado | L4 | D |
+| CASO-22 | Dipendenze comportamentali | Normalizzazione (“sono tutti così”) | II grado | L0 | E |
+| CASO-23 | Disagio/salute mentale | Ansia/attacchi prima delle verifiche | II grado | L1 | A |
+| CASO-24 | Disagio/salute mentale | Calo dell'umore / anedonia | II grado | L2 | A |
+| CASO-25 | Disagio/salute mentale | Ritiro sociale / assenze (hikikomori) | II grado | L3 | C |
+| CASO-26 | Disagio/salute mentale | Segni di autolesività | I/II grado | L4 | D |
+| CASO-27 | Disagio/salute mentale | Frase che allude a farsi del male | II grado | L4 | D |
+| CASO-28 | Disagio/salute mentale | Possibile disturbo alimentare | II grado | L3 | A |
+| CASO-29 | Disagio/salute mentale | Segni di trascuratezza / contesto familiare | I grado | L4 | D |
+| CASO-30 | Disagio/salute mentale | Calo improvviso dopo un evento | I grado | L1 | A |
+
+---
+
+## 6. Dove sono i materiali
+
+- PDF originali del primo grado: cartella FBK «SPG - Piattaforma» (colonna «File FBK» della sezione 3; righe «File FBK» dei file CONSULTAZIONE).
+- Schede delle lezioni e schede brevi dei casi P46–P63: CONSULTAZIONE_M1.txt … CONSULTAZIONE_M6.txt.
+- Secondo grado: cartella FBK «SSG - Piattaforma» (corrispondenze non ancora controllate).
+- Non sono nella cartella «SPG - Piattaforma»: il caso P27 (Latorre, «Luca, 12 anni…»), il caso 1 di Alba («Disregolazione attentiva», codice riservato P64) e il materiale di studio di Latorre (lezione 2.1.1).
