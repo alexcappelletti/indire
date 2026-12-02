@@ -1,0 +1,181 @@
+CONSULTAZIONE MODULO 1 — SCHEDE LEARNIS DELLE LEZIONI, PRIMO GRADO
+Schede derivate dai PDF della cartella FBK «SPG - Piattaforma»: non sono i PDF originali né istruzioni del bot. Ciò che non è marcato riporta la lezione; «[deduzione]» = elaborazione di Learnis; «non presente» = la lezione non lo dice. DA VALIDARE e dubbi restano tali. Non usare le diagnosi narrate come diagnosi del bot. Sotto ogni scheda la riga «File FBK» indica i file originali della lezione; i file dei casi sono anche in INDICE_CASI.txt.
+
+# Lezioni piattaforma INDIRE — PRIMO GRADO — Modulo 1
+## «Il Curriculum europeo di prevenzione (EUPC)»
+
+*Fonti lette: testo delle pagine, materiale di studio (PDF), slide (PDF) dei 3 video per ogni autore, guide di Palmiero, bibliografie. **Non letti:** i video (senza trascrizione) e gli archivi .zip di Palmiero (normativa, documenti, contributi: sono testi esterni già elencati nelle guide).*
+
+**Avvertenza generale sui video.** Per ogni autore le slide dei video sono presenti e coerenti con il materiale di studio. Non si può escludere che nei video ci siano esempi o indicazioni in più: segnalato dove le slide sono solo immagini (Filippone, video 1, slide 8, 10, 11).
+
+---
+
+## Lezione 1.1 — Principi fondamentali dell'EUPC (pagina 2791)
+
+### 1.1.1 Palmiero — Guida alla consultazione dei documenti normativi *(scheda breve: sotto-lezione documentale, senza casi)*
+
+*File FBK («SPG - Piattaforma»): Modulo1_Lezione1-1_Guida.pdf.*
+- **Link:** https://dipendenze.indire.it/mod/page/view.php?id=2791 · Materiali: guida PDF (8 pp., aggiornata a maggio 2026) + archivio normativa (non aperto).
+- **Utile per il bot (conoscenze validate e soglie):**
+  - Due livelli di riferimento: cornice scientifica europea (EUDA/EMCDDA) + quadro normativo italiano.
+  - Gerarchia delle fonti: Costituzione → leggi/D.Lgs. → decreti-legge convertiti → regolamenti (DPR, DM) → circolari e linee guida. Linee guida e circolari «non sono leggi» ma per dirigenti e personale «costituiscono indicazioni vincolanti».
+  - Norme per area: **sostanze** DPR 309/1990; D.L. 31/2025 art. 8 (docenti «sentinelle delle dipendenze») · **alcol** L. 125/2001; D.L. 158/2012 art. 7 · **digitale e azzardo** DM 183/2024; L. 107/2015 · **bullismo/cyberbullismo** L. 71/2017 (referente scolastico), DM 18/2021, L. 70/2024 (estende al bullismo tradizionale, codice interno), D.Lgs. 99/2025 (campagne, ISTAT, numero 114) · **salute** PNP 2020–2025, DM 254/2012 · **affettività** L. 107/2015 c.16, D.L. 104/2013 art.16, L. 77/2013, DDL S. 979 (in iter) · **ruoli** DPR 249/1998 e 235/2007 (Patto di corresponsabilità), CCNL, D.Lgs. 81/2008, **L. 70/2024 art. 5: obblighi del dirigente nella prevenzione e nel coinvolgimento delle famiglie**.
+  - Nota: non tutti i temi EUPC hanno una legge specifica; dove manca valgono linee guida, raccomandazioni UE, DDL.
+- **Zona di incertezza dichiarata:** la normativa cambia; «verificare sempre la versione vigente su Normattiva o sul sito del MIM».
+- [deduzione] Per il bot: è la fonte delle risposte normative (da far validare a INDIRE) e della mossa «riconoscere quando servono altre figure» (referente bullismo, dirigente).
+
+### 1.1.2 Cervone — La bussola della prevenzione efficace
+
+*File FBK («SPG - Piattaforma»): Modulo1_Lezione1-1_Materiale.pdf, Modulo1_Lezione1-1_Slide1.pdf, Modulo1_Lezione1-1_Slide2.pdf, Modulo1_Lezione1-1_Bibliografia.pdf, Modulo1_Lezione1-1_Caso1.pdf, Modulo1_Lezione1-1_Caso2.pdf.*
+1. **Identità.** Giampaolo Cervone (ingegnere, docente di area tecnica, formatore). Link: pagina 2791. Materiali letti: materiale di studio (4 pp.); slide video 1 «Approccio olistico e integrato» (16), video 2 «Adattare i principi EUPC a età, bisogni e risorse» (14), video 3 «Evidenza scientifica e buone pratiche» (16); bibliografia.
+2. **Tesi centrale.** Prevenire non è un singolo intervento ma un percorso progettato, che parte dai bisogni reali, usa evidenze, sviluppa competenze, coinvolge la rete e si valuta. La prevenzione lavora sul sistema intorno allo studente, non solo sull'individuo.
+3. **Conoscenze validate.**
+   - Le 5 direzioni della «bussola»: bisogni reali · evidenze e buone pratiche · competenze e fattori di protezione · rete educativa · valutazione (fonti: EMCDDA 2019 EUPC; EDPQS 2011; UNODC/WHO 2018).
+   - Percorso di progettazione: osservare segnali e bisogni → definire un problema specifico e realistico → scegliere strategie coerenti con evidenze e contesto → obiettivi, destinatari, attività, tempi, ruoli → coinvolgere la rete → realizzare con continuità → valutare e migliorare.
+   - Livelli della prevenzione: individuale, classe, scuola, famiglia, territorio.
+   - Il comportamento nasce dall'interazione tra caratteristiche personali, pari, famiglia, scuola (regole, clima), servizi, opportunità della comunità.
+   - Condizioni protettive: relazioni di fiducia, adulti disponibili, regole chiare, alternative positive, spazi di ascolto, messaggi coerenti. «La coerenza degli adulti è un fattore di protezione.»
+   - «Informare non basta»: servono conoscenze + competenze + contesto (riconoscere rischio, valutare conseguenze, gestire pressioni, comunicare assertivamente, chiedere aiuto).
+   - Segnali di intervento debole: isolato, nato dall'emergenza, basato sulla paura, senza obiettivi verificabili né seguito, scollegato dal curricolo, non adatto all'età, non valutato.
+   - Primo grado, bisogni tipici: appartenenza, pressione dei pari, conflitti, prime esposizioni a comportamenti rischiosi, digitale, difficoltà a chiedere aiuto, paura di essere esclusi. Focus: «decisioni, relazioni e gruppo dei pari».
+   - Dati usabili dalla scuola: osservazioni dei docenti, episodi ricorrenti, consigli di classe, questionari anonimi, colloqui, segnalazioni del territorio.
+4. **Segnali osservabili vs interpretazioni.** Esempi di segnali citati: ansia prima delle verifiche e richieste frequenti di uscire; stanchezza, «assenze strategiche», difficoltà di concentrazione; compagni che ridono quando uno sbaglia, altri in silenzio. Interpretazioni generiche da evitare come punto di partenza: «gli studenti stanno male», «c'è un problema con il gruppo classe». La distinzione esplicita osservazione/inferenza: **non presente** come tale; presente l'invito a passare dal «problema percepito» al «bisogno specifico, osservabile e prioritario».
+5. **Informazioni discriminanti.** Domande guida: «quali segnali indicano che questo bisogno è reale?»; quale bisogno emerge, chi sono i destinatari, quale età, quali competenze rafforzare, quali adulti coinvolgere, quali risorse ci sono, come verificare l'utilità; «quali relazioni influenzano maggiormente le scelte degli studenti?»; «chi è già presente nella rete? Chi manca?».
+6. **Interpretazioni alternative / errori tipici.** Agire «sull'onda dell'urgenza o dell'allarme»; credere che ciò che è «interessante, coinvolgente o emotivamente forte» sia efficace; chiedere allo studente «perché non scegli meglio?» invece di chiedersi «quali condizioni rendono più facile scegliere bene?»; usare la stessa attività per tutte le età.
+7. **Strategie del docente.** Fare: riformulare la richiesta in bisogno (es. «incontro sul benessere» → «gestione dello stress scolastico e organizzazione del tempo»); attività progressive su situazioni realistiche; spettatore attivo (carta-situazione, tre risposte dei pari, role play); mappa della rete educativa; verifiche semplici a 2 settimane / 1 mese. Non fare: conferenza unica allarmistica senza preparazione né seguito; invitare un esperto senza obiettivi condivisi (= «delega»). Conseguenze: l'intervento isolato «rischia di esaurirsi rapidamente», lascia solo lo studente, trasmette messaggi incoerenti.
+8. **Soglie e rinvii.** Nessuna soglia di invio individuale. Attori della rete: docenti, coordinatori, dirigente, referenti benessere/prevenzione, famiglie, servizi educativi e sanitari, enti locali, associazioni, sportello d'ascolto. «Coinvolgere non significa delegare.»
+9. **Zone di incertezza.** Non presente in forma esplicita. Solo: «non indica una strada identica per tutti»; adattare all'età e alle risorse.
+10. **Domande riflessive.** «Quali condizioni rendono più facile scegliere bene?» · «Quale collegamento [della rete] rafforzare per primo?» · «Quale modifica renderebbe l'intervento più solido?» (semaforo verde/giallo/rosso) · «La proposta è concreta, sostenibile e coerente con l'EUPC?»
+11. **Citazioni.** «Non basta chiedere allo studente: "Perché non scegli meglio?"» (slide video 1, p. 9) · «un'attività interessante non è automaticamente efficace» (slide video 3, p. 9).
+
+[deduzione] **Peso per il bot:** lezione di livello *progettazione/scuola*, non di lettura del singolo caso. Serve soprattutto alle mosse «confrontare strategie», «anticipare conseguenze», «evidenziare elementi trascurati» (la rete, la coerenza degli adulti) e a riformulare richieste vaghe del docente in bisogni osservabili.
+
+---
+
+## Lezione 1.2 — Le aree di intervento del Curriculum EUPC (pagina 2792)
+
+### 1.2.1 Palmiero — Documenti e materiali *(scheda breve)*
+
+*File FBK («SPG - Piattaforma»): Modulo1_Lezione1-2_Guida.pdf.*
+- Guida (2 pp.) a 4 fonti: **HBSC-Italia 2022** (ISS/Min. Salute 2024) su alimentazione e attività fisica (89.321 ragazzi di 11, 13, 15, 17 anni) e su **comportamenti di dipendenza** (alcol, tabacco, e-cig, cannabis, azzardo); **Piano d'azione nazionale salute mentale 2025–2030** (sportelli d'ascolto nelle scuole, alfabetizzazione emotiva, 80 mln € per il 2026); **Standard internazionali UNODC/OMS 2018** (versione italiana).
+- [deduzione] Fonti epidemiologiche già validate: base per «mettere in relazione il caso con conoscenze validate».
+
+### 1.2.2 Filippone — Competenze per la vita: educare i giovani a navigare il mondo
+
+*File FBK («SPG - Piattaforma»): Modulo1_Lezione1-2_Materiale.pdf, Modulo1_Lezione1-2_Bibliografia.pdf, Modulo1_Lezione1-2_Caso1.pdf, Modulo1_Lezione1-2_Caso2.pdf.*
+1. **Identità.** Floriana Anna Maria Filippone (sociologa, formatrice, content writer INDIRE). Link: pagina 2792. Materiali letti: materiale di studio (13 pp. con bibliografia); slide video 1 «Debate, simulazioni e giochi di ruolo» (13; **slide 8, 10, 11 solo immagini** → contenuto forse solo nel video), video 2 «Bullismo e cyberbullismo: il ruolo del docente» (19), video 3 «Cyberbullismo: attacco virtuale, danno reale» (19); bibliografia ragionata.
+2. **Tesi centrale.** Bullismo e cyberbullismo sono «sintomi» di dinamiche relazionali disfunzionali del gruppo (potere, diversità), non solo questioni disciplinari. Secondo l'EUPC la prevenzione efficace allena life skills, empatia, assertività e resistenza alla pressione; bullo e vittima condividono una base di insicurezza.
+3. **Conoscenze validate.**
+   - Definizione scientifica (Olweus 1993): esposizione ripetuta nel tempo ad azioni offensive di uno o più compagni. Definizione normativa (L. 70/2024, che modifica L. 71/2017): pressione, aggressione, molestia, ricatto, ingiuria, denigrazione o diffamazione reiterata con lo scopo di isolare, emarginare o ledere.
+   - Tre criteri concomitanti: **intenzionalità** (distingue dalla bravata e dall'«aggressività ludica»), **reiterazione** (episodi «attesi e organizzati»), **asimmetria di potere**.
+   - Dati: 1 ragazzo su 5 vittima di bullismo; 68% degli 11–19enni ha subito offese online o offline (ISTAT/UNICEF 2025). Tasso di denuncia stimato 5–10% (slide, fonte indicata: ISTAT 2025).
+   - Bullismo vs cyberbullismo: confini spazio-temporali (limitati / 24 ore su 24), identità (palese / anonima), pubblico (circoscritto / potenzialmente infinito), percezione delle conseguenze (immediata / mitigata o assente).
+   - Forme di cyberbullismo: flaming, cyberstalking, denigrazione, outing.
+   - Dati digitali (slide video 3): 77,5% degli adolescenti si dichiara dipendente dai dispositivi; ~30% dei 12–17enni oltre 4 ore al giorno; ~13,5% degli 11–15enni con rapporto disfunzionale con i social. *(Fonti: siti divulgativi in sitografia, es. sanita33.it — più deboli delle altre.)*
+   - Modello EUPC ecologico: il comportamento si spiega con l'interazione persona-ambienti (classe, pari, digitale, strada, relazioni). I programmi solo informativi sono inefficaci (EMCDDA 2019; UNODC 2018).
+   - Responsabilità giuridica del docente: art. 28 Cost., art. 357 c.p. (pubblico ufficiale), CCNL (obbligo di vigilanza sui minori), L. 70/2024 (finalità rieducative).
+4. **Segnali osservabili vs interpretazioni.** Segnali d'allarme «soprattutto se concomitanti»: isolamento, avversione per la scuola, difficoltà relazionali, calo del rendimento, sintomi fisici/emotivi (ansia, stress, nervosismo, tristezza). Interpretazioni proposte dall'autrice: il bullo come personalità fragile che costruisce un «personaggio»; la vittima resa tale dalla **remissività** (circolo offesa → remissività → reiterazione). [deduzione] Sono letture psicologiche generali, non segnali osservabili: il bot dovrebbe presentarle come ipotesi.
+5. **Informazioni discriminanti.** C'è intenzionalità? C'è ripetizione nel tempo? C'è disparità di forze? (per distinguere bullismo da bravata/scherzo/conflitto). Domande della slide: chi è il bullo, come sceglie la vittima, cosa li accomuna. Altro: **non presente**.
+6. **Interpretazioni alternative / errori tipici.** Scambiare l'aggressività ludica o lo screzio per bullismo (e viceversa). Errore: credere che la vittima sia scelta per caratteristiche esterne (etnia, religione, aspetto) — secondo l'autrice è la reazione che rende possibile la reiterazione. Errore: etichettare il bullo, punizioni «esemplari» (rinforzo negativo). Errore: prevenzione basata su avvertimenti e «terrorismo psicologico».
+7. **Strategie del docente.** Con la vittima: prendere sul serio, ascoltare senza giudicare, proteggere la riservatezza, attivare la rete di supporto. Con il bullo: evitare l'etichetta, evitare punizioni esemplari, «indagare il sottotesto», valorizzare le risorse positive. In classe: storytelling, drammatizzazione, «vestire i panni dell'altro», teatro sociale con inversione dei ruoli, debate (imputato, vittima, giuria), prodotti digitali (podcast, reel, cortometraggio); educazione alla cittadinanza digitale («non divieti ma suggerimenti»), web reputation, peer education, coinvolgimento delle famiglie. Conseguenza dichiarata: atteggiamenti etichettanti o screditanti verso il bullo «potrebbero sortire effetti fortemente contrari».
+8. **Soglie e rinvii.** «Attivare la rete di supporto» (non specificata). Riferimenti: L. 70/2024, L. 71/2017, DM 18/2021, Direttiva MIM 83/2023 (Educazione alle relazioni), DM 183/2024. Soglie operative (quando chiamare chi): **non presente**.
+9. **Zone di incertezza.** I confini tra prevaricazioni sono «mai chirurgicamente definiti». Altro: non presente. [deduzione] I profili di bullo e vittima sono presentati con sicurezza, senza dichiararne i limiti: il bot dovrebbe esplicitare l'incertezza.
+10. **Domande riflessive.** «L'azione dell'insegnante rispetto ad episodi di bullismo agito o paventato è questione di sensibilità o di responsabilità?» · «Quali sono le dinamiche che caratterizzano gli atti di bullismo? Come sceglie la sua vittima?»
+11. **Citazioni.** «ciò che fa la differenza non è il bagaglio informativo maturato sui rischi, ma la qualità delle abilità e competenze effettivamente esperite e agite» (materiale di studio, p. 2) · «Indagare il sottotesto» (slide video 2, p. 17).
+
+[deduzione] **Peso per il bot:** è la lezione del Modulo 1 più vicina alla lettura di un caso. Fornisce il criterio discriminante più usabile (intenzionalità / reiterazione / asimmetria) → mosse «richiedere informazioni discriminanti», «proporre interpretazioni alternative» (bravata vs bullismo), «confrontare strategie» (sanzione vs rieducazione).
+
+---
+
+## Lezione 1.3 — Il ruolo dei docenti e del personale ATA nella prevenzione (pagina 2793)
+
+### 1.3.1 Palmiero — Contributi scientifici *(scheda breve)*
+
+*File FBK («SPG - Piattaforma»): Modulo1_Lezione1-3_Guida.pdf.*
+- Guida (2 pp.) a 4 contributi: Daniele (2022), studio qualitativo sulla salute mentale a scuola — gli studenti vedono una scuola «poco attenta alla salute mentale», il docente come modello; Report del Consiglio Nazionale dei Giovani sul disagio giovanile (pandemia, web, solitudine); IUHPE/DoRS 2014 «Promuovere la salute a scuola» (Health Promoting School, coinvolgimento di **tutto** il personale); OCSE/INVALSI TALIS 2024 Italia (calo della collaborazione tra docenti: feedback da osservazione in classe −7 punti, attività congiunte −3 punti, 2018–2024).
+
+### 1.3.2 Parente — Costruire una cultura della prevenzione nella scuola: il ruolo della comunità educante
+
+*File FBK («SPG - Piattaforma»): Modulo1_Lezione1-3_Materiale.pdf, Modulo1_Lezione1-3_Bibliografia.pdf, Modulo1_Lezione1-3_Caso1.pdf, Modulo1_Lezione1-3_Caso2.pdf.*
+1. **Identità.** Lia Parente (psicologa forense, psicoterapeuta, dottoranda Sapienza). Link: pagina 2793. Materiali letti: materiale di studio (8 pp.); slide video 1 «Il personale ATA come sentinella del benessere» (21), video 2 «Governare la prevenzione» (21), video 3 «Il docente come facilitatore, educatore e modello» (21+); bibliografie.
+2. **Tesi centrale.** La prevenzione è una responsabilità diffusa e una competenza organizzativa della scuola. Il docente e l'ATA non diagnosticano: **osservano cambiamenti persistenti, descrivono fatti, documentano e condividono** dentro procedure; la lettura clinica spetta ad altri.
+3. **Conoscenze validate.**
+   - Eziologia multifattoriale: uso di sostanze e dipendenze comportamentali nascono dall'interazione di variabili individuali, familiari, sociali, ambientali (EMCDDA 2024; UNODC 2022).
+   - Fattori protettivi: qualità della relazione docente-studente, senso di appartenenza, clima di classe, partecipazione, competenze socio-emotive (CASEL 2020; Durlak et al. 2011; WHO 2021). **School connectedness** (CDC) tra i fattori protettivi più potenti rispetto a sostanze, violenza, abbandono, salute mentale.
+   - Prevenzione universale / selettiva / indicata: il docente opera soprattutto nella universale e contribuisce all'identificazione precoce.
+   - Vantaggio della scuola: la **continuità della relazione** permette di vedere l'evoluzione nel tempo (Bronfenbrenner & Morris 2006; WHO 2021).
+   - Le 4 aree dei segnali: emotiva (tristezza persistente, irritabilità, ansia, apatia), comportamentale (impulsività, aggressività, ritiro, oppositività), relazionale (isolamento, conflitti, difficoltà), scolastica (calo del rendimento, assenze frequenti, disinvestimento).
+   - ATA: osserva in contesti informali (ingresso, corridoi, cortile, mensa, biblioteca/laboratori) dove emergono indicatori non visibili in classe; indicatori: isolamento progressivo, cambi di abitudini, conflittualità ricorrente, trascuratezza igienica, alterazione dell'umore, difficoltà di regolazione emotiva, condotte a rischio.
+   - Implementation Science: un programma valido funziona solo se implementato con formazione, risorse, monitoraggio, adattamento senza tradirne i principi (Fixsen 2005; Proctor 2011). Indicatori di processo vs di esito.
+4. **Segnali osservabili vs interpretazioni.** **È il punto forte della lezione.** Osservazione: «Isolato durante l'intervallo per cinque giorni consecutivi», «Litigi ripetuti con i compagni», «Improvviso calo della partecipazione». Interpretazione (da evitare per chi osserva): «Lo studente è depresso», «È un ragazzo aggressivo», «Non è più motivato». L'interpretazione richiede attribuzione di significati, ipotesi, competenze cliniche. «L'osservazione educativa descrive; la valutazione clinica interpreta.»
+5. **Informazioni discriminanti.** Il cambiamento è **persistente** rispetto al funzionamento abituale dello studente? È **significativo** e **contestualizzato**? C'è **compromissione funzionale**? Cosa è stato osservato, **quando**, con **quale frequenza**, in **quali contesti**?
+6. **Interpretazioni alternative / errori tipici.** «Nessun singolo indicatore basta a trarre conclusioni.» I segnali «meritano approfondimento, non prove di una condizione patologica». Errore: fermarsi al singolo episodio; etichettare; «sorveglianza» (controllo del singolo evento, giudica e classifica) invece di «vigilanza relazionale» (attenzione ai cambiamenti, rispetta la persona, favorisce il dialogo); interpretazioni isolate del singolo adulto.
+7. **Strategie del docente.** Costruire relazioni positive, clima inclusivo, osservare precocemente, favorire competenze socio-emotive (life skills OMS: ascolto, problem solving, pensiero critico, gestione emotiva, cooperazione), collaborare. Sequenza: **Osservazione → Documentazione → Condivisione → Valutazione → Attivazione della rete** (oppure: osservare, condividere, collaborare, intervenire, monitorare). Comunicazione «tempestiva, oggettiva, sintetica, rispettosa della riservatezza». Non fare: diagnosticare, agire da solo. Conseguenza della condivisione: «meno interpretazioni isolate», «decisioni proporzionate».
+8. **Soglie e rinvii.** **Semaforo:** verde = osservazione occasionale, episodio isolato · giallo = cambiamenti persistenti e compromissione funzionale · rosso = condivisione con il team: peggioramento, rischio. Indicatori per attivare la rete: cambiamenti che persistono, funzionamento scolastico compromesso, comportamenti a rischio, necessità di approfondimento condiviso. Chi: team docente, dirigente, «se previsto dai protocolli» altre figure e servizi territoriali; ATA deve conoscere le procedure di segnalazione. Il dirigente ha funzione di governance. Norme specifiche: **non presenti** (solo «nel rispetto della normativa vigente»).
+9. **Zone di incertezza.** Il disagio «può manifestarsi con segnali sfumati»; nessun indicatore singolo è conclusivo; il significato dei comportamenti compete alle figure cliniche.
+10. **Domande riflessive.** «Perché alcune scuole riescono realmente a prevenire?» (slide video 2). Altre esplicite: non presenti. [deduzione] Implicite: «Cosa ho visto esattamente, quando, quante volte, dove?» — «Sto descrivendo o interpretando?»
+11. **Citazioni.** «L'osservazione educativa descrive; la valutazione clinica interpreta.» (slide video 3, p. 14) · «Il ruolo dell'insegnante non consiste nel diagnosticare» (materiale di studio, p. 3).
+
+[deduzione] **Peso per il bot:** è la lezione che fonda direttamente tre mosse della grammatica: «distinguere osservazione e inferenza», «richiedere informazioni discriminanti» (persistenza, frequenza, contesti, compromissione), «riconoscere quando servono altre figure» (semaforo). Il semaforo è il candidato più concreto a regola di attivazione del bot.
+
+---
+
+## Sintesi — cosa porta il Modulo 1 alla grammatica della conversazione [deduzione]
+
+| Mossa Doc 1 §5.3 | Fonte più forte nel Modulo 1 |
+|---|---|
+| Distinguere osservazione e inferenza | Parente (esempi «osservazione vs interpretazione») |
+| Richiedere informazioni discriminanti | Parente (persistenza, frequenza, contesti); Filippone (intenzionalità, reiterazione, asimmetria) |
+| Proporre interpretazioni alternative / controesempio | Filippone (bravata, aggressività ludica vs bullismo) |
+| Mettere in relazione con conoscenze validate | Palmiero (norme, HBSC, UNODC/OMS); Filippone (dati ISTAT/UNICEF); Parente (fattori protettivi) |
+| Esplicitare il grado di incertezza | Parente (segnali sfumati, nessun indicatore basta) |
+| Confrontare strategie / anticipare conseguenze | Cervone (intervento debole vs percorso); Filippone (sanzione vs rieducazione) |
+| Evidenziare elementi trascurati | Cervone (rete, coerenza degli adulti, sistema) |
+| Riconoscere quando servono altre figure | Parente (semaforo, attivazione rete); Palmiero (referente, dirigente, L. 70/2024) |
+| Chiedere evidenze · restituire il percorso · promuovere la revisione | Non trattate direttamente nel Modulo 1 |
+
+**Lacune del Modulo 1 (da tenere a mente):** nessuna soglia operativa per bullismo (chi chiamare, quando, con quale procedura); nessun protocollo per sostanze o dipendenze digitali (il modulo è di cornice); la distinzione osservazione/inferenza è solida solo in Parente.
+
+---
+---
+
+# Collegamento lezione ↔ casi (Modulo 1)
+
+*Casi letti dalla piattaforma (PDF dentro le lezioni) il 10/10/2026. Tutti e 6 i casi del Modulo 1 **sono già nel corpus** (P16, P17, P22, P23, P34, P35): nessun caso nuovo P46+ in questo modulo.*
+*Mosse = elenco Doc 1 §5.3. Il collegamento caso → lezione è **scritto nella piattaforma**; il collegamento caso → contenuto/mossa è **[deduzione]** di Learnis, salvo dove cito il testo del caso.*
+
+## Tabella
+
+| Caso | Lezione | Cosa il caso mette alla prova (della lezione) | Mosse della grammatica attivate | Legame | Note |
+|---|---|---|---|---|---|
+| **P16** — Cervone 1 «La sfida online, pressione dei pari, responsabilità digitale…» (classe, chat privata, video provocatori) | 1.1 Cervone | Bisogni tipici del primo grado (appartenenza, pressione dei pari, digitale); «coinvolgere senza delegare»; famiglie con comunicazione «non allarmistica»; lavoro sul gruppo, non sul singolo. Il caso dice di evitare «sia la minimizzazione sia una risposta esclusivamente sanzionatoria» | Richiedere informazioni discriminanti (scherzo o dinamica lesiva? ripetizione, difficoltà a sottrarsi) · Confrontare strategie (punire / lavorare sul gruppo) · Anticipare conseguenze (la sola punizione «rischia di spostare la dinamica in ambienti meno visibili») · Riconoscere altre figure (coordinatore, referente benessere, referente bullismo, «azioni di tutela») · Mettere in relazione con conoscenze validate (L. 71/2017 in bibliografia) | **Diretto** | Si collega bene anche a Filippone 1.2 (criteri intenzionalità/reiterazione/asimmetria, cyberbullismo). Segnali precoci elencati nel caso: tensioni, isolamento, risate su contenuti non spiegati, reticenza con gli adulti. Esito non narrato. |
+| **P17** — Cervone 2 «Il gruppo che esclude…» (classe prima, intervallo, piccolo gruppo decide chi gioca) | 1.1 Cervone | Lavorare sul sistema-classe; regole in comportamenti osservabili; valutazione e monitoraggio (schede anonime, consiglio di classe) | Distinguere osservazione e inferenza (annotare segnali in momenti informali) · Richiedere informazioni discriminanti (episodio occasionale o dinamica stabile?) · Proporre interpretazioni alternative (evitare la lettura «colpevoli/vittime») · Evidenziare elementi trascurati (contesto relazionale, chi resta in silenzio) · Confrontare strategie · Anticipare conseguenze (etichettare pubblicamente) | **Diretto** | Il caso usa un metodo che è **più vicino a Parente 1.3** che a Cervone: osservazione sistematica di intervallo, entrata, uscita, cambi d'ora. Fonti del caso: Olweus, Salmivalli (bullismo come processo di gruppo), Menesini. Esito non narrato. Nessun rinvio esterno. |
+| **P22** — Filippone 1 «Vedere oltre lo sguardo…» (II B «turbolenta», scherzi pesanti a turno, ruoli che si invertono) | 1.2 Filippone | Prevenzione con life skills, storytelling, gioco di ruolo invece delle punizioni (il caso: note e punizioni «a nulla sono servite»). Responsabilità diffusa | **Introdurre un controesempio** (non c'è «un unico bullo»: i ruoli bullo/vittima ruotano → mette in crisi i profili della lezione) · Richiedere informazioni discriminanti (è bullismo o «scherzo»? c'è asimmetria se i ruoli si invertono?) · Confrontare strategie (sanzione / percorso sulle emozioni) · Anticipare conseguenze · Evidenziare elementi trascurati (genitori: figli «educatissimi a casa»; tensioni docenti-ATA sulla vigilanza) | **Parziale** | Esito narrato positivo («non si ride più "di" ma si ride "con"»). Alcune pratiche sono **riportate dall'autrice, non da raccomandare**: corso «obbligatorio» con ricadute sul voto, lettura in plenaria di testi personali, empatia esercitata «anche forzatamente», uso dell'AI senza effetti dimostrati. Il PDF conserva istruzioni del modello («max 1.800 battute»). **Anomalia nota:** «La storia di Luca» ha nei due casi DOI diversi; secondo la bibliografia della lezione il DOI giusto di Luca è 20814653 (quello di P22) → l'errore è in P23. |
+| **P23** — Filippone 2 «Quando l'integrazione passa attraverso i fumetti» (Lee She, nuova compagna, esclusione e prime prese in giro sull'accento) | 1.2 Filippone | Fase che precede il bullismo («dall'esclusione al diventare bersaglio… il passo è breve»): la lezione cita proprio il «nuovo compagno appena arrivato» e le leve discriminatorie. Gruppi eterogenei, valorizzare le competenze, gioco di ruolo «Storia di Luca», educazione civica | Confrontare strategie (intervento curricolare cooperativo) · Evidenziare elementi trascurati (gruppetti «granitici» dalla primaria, fazioni) · **Distinguere osservazione e inferenza** — in negativo: il caso spiega il silenzio di Lee She con «per tradizione i cinesi sono particolarmente schivi» (inferenza stereotipata dell'autrice) | **Parziale** | Esito narrato positivo. **Lo stereotipo è dell'autrice e il bot non deve mai riusarlo come spiegazione.** [deduzione] Può servire al contrario, come esempio di inferenza da mettere in discussione. Nessun coinvolgimento di famiglia o di altre figure. **Anomalia:** DOI di «La storia di Luca» = 20814543, che nella lezione è il DOI di «La storia di Sofia». Istruzioni del modello rimaste nel PDF. |
+| **P34** — Parente 1 «Quando il cambiamento diventa un segnale…» (Marco, II media: meno partecipazione, distratto, evita i compagni, calo del rendimento; l'ATA lo vede solo all'intervallo) | 1.3 Parente | **Quasi tutta la lezione:** cambiamento rispetto al funzionamento abituale; osservare senza interpretare; contributo dell'ATA; sequenza osservare → documentare → condividere → colloquio → famiglia → dirigente/servizi | Distinguere osservazione e inferenza · Richiedere informazioni discriminanti (persistente? in più contesti? in più dimensioni?) · **Proporre interpretazioni alternative** (i docenti sono divisi: «fisiologica fase adolescenziale» oppure approfondire) · **Esplicitare il grado di incertezza** (le informazioni «non consentono di individuare con certezza la causa») · Confrontare strategie (attendere / considerare transitorio / osservazione condivisa) · Riconoscere altre figure (graduale: famiglia → figure d'istituto → servizi) · Chiedere evidenze (in parte: a sostegno della lettura «fase fisiologica») | **Diretto** | È il caso del Modulo 1 più vicino alla struttura del prototipo (dilemma decisionale + percorso graduale). Domanda del caso molto utile per il bot: «come distinguere un cambiamento evolutivo fisiologico da una situazione che richiede un approfondimento educativo?». Esito non narrato. |
+| **P35** — Parente 2 «Osservare oltre l'aula…» (Sara, III media: in classe tutto normale; l'ATA la vede sempre nello stesso punto del corridoio, evita i compagni, «turbata» dopo aver guardato il telefono) | 1.3 Parente | Ruolo dell'ATA; osservazione nei contesti informali; descrivere i fatti senza interpretarli; comunicazione nei canali previsti | Distinguere osservazione e inferenza · **Esplicitare il grado di incertezza** (l'ATA teme di essere ignorato o di allarmare troppo) · Proporre interpretazioni alternative (le prospettive di docenti e ATA divergono: la divergenza è essa stessa un'informazione) · Richiedere informazioni discriminanti · Riconoscere altre figure (dirigente, consiglio di classe, colloquio, famiglia, servizi) · Promuovere la revisione di una posizione (in parte: i docenti che «non hanno rilevato criticità») | **Diretto** | [deduzione] Il dettaglio del telefono può far pensare al cyberbullismo, ma **il caso non lo dice**: è proprio il punto in cui il bot dovrebbe frenare la conclusione affrettata. Esito non narrato. |
+
+## Contenuti della lezione che nessun caso del Modulo 1 allena [deduzione]
+
+- **Norme (Palmiero, Filippone):** nessun caso chiede al docente quale norma si applica o quali obblighi ha (L. 70/2024, L. 71/2017, DM 18/2021, obbligo di vigilanza, responsabilità giuridica). Solo P16 cita la L. 71/2017 in bibliografia.
+- **Dati epidemiologici** (HBSC, ISTAT/UNICEF, ESPAD): nessun caso li usa.
+- **Sostanze, alcol, azzardo, dipendenze digitali:** **nessuno** dei 6 casi riguarda una dipendenza. Il Modulo 1 allena solo relazioni, bullismo/esclusione e osservazione del disagio. P16 tocca il digitale, ma come pressione dei pari, non come uso problematico.
+- **Cyberbullismo specifico** (flaming, outing, anonimato, pubblico infinito): solo P16, in parte.
+- **Cervone — progettazione e valutazione** (semaforo degli interventi, scheda di adattamento all'età, «dal problema percepito al bisogno reale»): allenati solo in parte (P17 monitoraggio, P16 autovalutazione finale).
+- **Parente — governance e Implementation Science** (dirigente, indicatori di processo e di esito): solo accennati nelle domande di P35 sulle «procedure organizzative».
+- **Semaforo verde/giallo/rosso di Parente:** nessun caso lo usa in modo esplicito, ma P34 e P35 sono i casi naturali per allenarlo.
+
+## Mosse della grammatica che nessun caso del Modulo 1 allena (o allena poco) [deduzione]
+
+| Mossa | Copertura nel Modulo 1 |
+|---|---|
+| Restituire sinteticamente il percorso di ragionamento | **Nessun caso.** È un comportamento del bot, non un contenuto: va progettato nella grammatica, non cercato nei casi. |
+| Chiedere evidenze a sostegno di un'interpretazione | **Debole:** solo P34 (la lettura «fase fisiologica» dei docenti). |
+| Promuovere la revisione di una posizione iniziale | **Debole:** P34 e P35 (i docenti divisi o che «non vedono nulla»), mai esplicito. |
+| Introdurre un controesempio | **Solo P22** (classe senza un unico bullo, ruoli che si invertono). |
+| Riconoscere quando servono altre figure | Presente (P16, P34, P35), ma **senza soglie operative**: i casi dicono «se necessario», «nel rispetto delle procedure vigenti». |
+
+## Sintesi per la grammatica [deduzione]
+
+- **Casi più forti per il prototipo:** P34 e P35 (Parente). Hanno un dilemma, punti di vista che non coincidono, incertezza dichiarata e un percorso graduale di rinvio. P17 viene subito dopo.
+- **Casi da usare con cautela:** P22 e P23 (Filippone). Raccontano interventi già riusciti (esito positivo), quindi lasciano poco spazio al ragionamento del docente. Contengono anche pratiche e uno stereotipo da non riprendere. Sono utili come controesempio (P22) e come esempio di inferenza da smontare (P23).

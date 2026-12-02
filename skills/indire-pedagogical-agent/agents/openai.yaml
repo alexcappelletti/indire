@@ -1,0 +1,6 @@
+interface:
+  display_name: "Learnis — Laboratorio di ragionamento docente"
+  short_description: "Esplora situazioni di disagio e uso problematico del digitale"
+  brand_color: "#173E9B"
+  default_prompt: "Aiutami a scegliere un caso per tema: bullismo, digitale, sostanze o disagio, usando $indire-pedagogical-agent per accompagnarmi nel processo"
+

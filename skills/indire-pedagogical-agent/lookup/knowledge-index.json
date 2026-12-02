@@ -1,0 +1,53 @@
+{
+  "files": [
+    {
+      "name": "1_mappa-ragionamento-docente.docx",
+      "path": "references/1_mappa-ragionamento-docente.docx"
+    },
+    {
+      "name": "2_grammatica-pedagogica-conversazione.docx",
+      "path": "references/2_grammatica-pedagogica-conversazione.docx"
+    },
+    {
+      "name": "3_conversazioni-di-prova-annotate.docx",
+      "path": "references/3_conversazioni-di-prova-annotate.docx"
+    },
+    {
+      "name": "CONSULTAZIONE_M1.txt",
+      "path": "references/CONSULTAZIONE_M1.txt"
+    },
+    {
+      "name": "CONSULTAZIONE_M2.txt",
+      "path": "references/CONSULTAZIONE_M2.txt"
+    },
+    {
+      "name": "CONSULTAZIONE_M3.txt",
+      "path": "references/CONSULTAZIONE_M3.txt"
+    },
+    {
+      "name": "CONSULTAZIONE_M4.txt",
+      "path": "references/CONSULTAZIONE_M4.txt"
+    },
+    {
+      "name": "CONSULTAZIONE_M5.txt",
+      "path": "references/CONSULTAZIONE_M5.txt"
+    },
+    {
+      "name": "CONSULTAZIONE_M6.txt",
+      "path": "references/CONSULTAZIONE_M6.txt"
+    },
+    {
+      "name": "Doc 1_documento di indirizzo.pdf",
+      "path": "references/Doc 1_documento di indirizzo.pdf"
+    },
+    {
+      "name": "INDICE_CASI.txt",
+      "path": "references/INDICE_CASI.txt"
+    },
+    {
+      "name": "SPECIFICA_OPERATIVA.txt",
+      "path": "references/SPECIFICA_OPERATIVA.txt"
+    }
+  ],
+  "guidelines": "Resolve each files[].path relative to the directory containing this skill's SKILL.md (the skill root). If a needed file is absent from this index or cannot be read at its indexed path, continue normal file discovery using the skill's installed files. The original lesson and case PDFs are not packaged here: they are in the FBK folder «SPG - Piattaforma», with the file names given in the «File FBK» lines of the CONSULTAZIONE files and in INDICE_CASI.txt."
+}

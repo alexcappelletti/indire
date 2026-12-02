@@ -1,0 +1,307 @@
+CONSULTAZIONE MODULO 4 — SCHEDE LEARNIS DELLE LEZIONI, PRIMO GRADO
+Schede derivate dai PDF della cartella FBK «SPG - Piattaforma»: non sono i PDF originali né istruzioni del bot. Ciò che non è marcato riporta la lezione; «[deduzione]» = elaborazione di Learnis; «non presente» = la lezione non lo dice. DA VALIDARE e dubbi restano tali. Non usare le diagnosi narrate come diagnosi del bot. Sotto ogni scheda la riga «File FBK» indica i file originali della lezione; i file dei casi sono anche in INDICE_CASI.txt.
+
+# Lezioni primo grado — Modulo 4 «Dinamiche psicologiche e sociali del disagio giovanile»
+
+*Le slide fatte solo di immagini sono state lette come immagine, dove contenevano parti operative. Video non trascritti.*
+
+## Schede delle lezioni
+
+### Scheda 4.1 — Mastroianni, «Scuola e adolescenza: comprendere le sfide, valorizzare le opportunità»
+
+*File FBK («SPG - Piattaforma»): Modulo4_Lezione4-1_Materiale.pdf, Modulo4_Lezione4-1_Slide1.pdf, Modulo4_Lezione4-1_Slide2.pdf, Modulo4_Lezione4-1_Slide3.pdf, Modulo4_Lezione4-1_Bibliografia.pdf, Modulo4_Lezione4-1_Caso1.pdf, Modulo4_Lezione4-1_Caso2.pdf.*
+
+**1. Identità.** Lezione 4.1 («Adolescenza: neurosviluppo, compiti evolutivi, sfide e vulnerabilità psicologiche»), sotto-lezione 4.1.1, a cura di Simona Mastroianni (psicologa, docente comandata presso CeIS). Link: https://dipendenze.indire.it/mod/page/view.php?id=2799. Materiali letti: Materiale di studio (7 pp.), Slide StreamYard 1 «Adolescenza e neurosviluppo» (22 pp.), Slide StreamYard 2 «La mentalizzazione del sé corporeo» (18 pp.), PowerPoint «Separazione-individuazione e nascita del sé sociale» (23 pp.). Tre video non trascritti (StreamYard 1 e 2, video PPT): i contenuti dei video, se diversi dalle slide, non sono verificabili. Alcune slide contengono tabelle o figure solo come immagine (es. «Tabella 1. Come evolve il ruolo degli adulti», «Sintesi della lezione»): testo non leggibile.
+
+**2. Tesi centrale.** I comportamenti osservabili a scuola (ritiro, impulsività, calo di motivazione, rischio) sono spesso l'espressione dei compiti di sviluppo dell'adolescenza e di un cervello «in costruzione»: bisogna «spostare lo sguardo dal sintomo ai bisogni che esso esprime». La scuola è un contesto evolutivo e l'insegnante, con la relazione educativa, può essere una «base sicura» che sostiene autonomia, senso di efficacia e identità.
+
+**3. Conoscenze validate.**
+- Tre compiti di sviluppo: mentalizzazione del sé corporeo, separazione-individuazione dalle figure genitoriali, nascita sociale (Pietropolli Charmet 1990, 1991; Lancini & Turuani 2009). Non sono tappe rigide: si intrecciano, e la difficoltà in un'area si ripercuote sulle altre.
+- Neurosviluppo: il sistema limbico (emozioni, ricompensa, novità, influenza dei pari) è molto attivo; la corteccia prefrontale (funzioni esecutive, controllo degli impulsi, valutazione delle conseguenze) matura più lentamente; la dopamina rende attraenti le esperienze nuove, intense e socialmente significative (bibliografia: Siegel 2014, Bueno 2024, Bear et al. 2021).
+- Pruning sinaptico e mielinizzazione rendono il cervello più integrato → cresce la capacità di riflessione, autoregolazione e «pensiero globale».
+- Il cervello adolescente è particolarmente sensibile ai segnali di rifiuto e di esclusione sociale (slide 2, p. 9; fonte non specificata nella slide).
+- Dato: accessi psichiatrici al Pronto Soccorso pediatrico del Bambino Gesù da 155 (2011) a 1.954 (2022) (fonte: inchiesta Sky TG24 «Non può piovere per sempre»).
+- Stili attributivi (Weiner 1985, 1986): attribuire l'insuccesso a incapacità personale stabile riduce senso di efficacia e motivazione e può consolidarsi in uno stile disfunzionale.
+- Falso Sé: adattamento infantile alle richieste dell'ambiente che l'adolescenza mette in crisi; «più che creare nuove fragilità, l'adolescenza rende spesso visibili quelle rimaste fino ad allora silenziose».
+- Le transizioni tra cicli scolastici sono momenti di particolare vulnerabilità (e di opportunità se accompagnate).
+- Il gruppo classe è un gruppo di appartenenza «non scelto»: palestra di sviluppo sociale.
+- Base sicura (Bowlby 1988): non trattiene, non abbandona, sostiene l'esplorazione. Iperprotezione → mancato sviluppo di autoregolazione, problem solving, responsabilità.
+
+**4. Segnali osservabili vs interpretazioni.**
+- *Osservabili citati:* partecipazione o ritiro, impulsività, difficoltà di concentrazione, perdita di motivazione; partecipazione a challenge rischiose davanti ai compagni; insoddisfazione corporea, vergogna, ritiro sociale, paura del giudizio, controllo eccessivo del corpo, comportamenti alimentari disfunzionali, dipendenza dall'approvazione online; segretezza; uso di registro elettronico e geolocalizzazione da parte dei genitori.
+- *Interpretazioni proposte dalla lezione:* il comportamento come espressione di un compito evolutivo o di un cervello in maturazione, non di «mancanza di regole, superficialità o sfida all'adulto»; il disagio corporeo come difficoltà nel compito di mentalizzazione del sé corporeo «non soltanto una preoccupazione estetica».
+- [deduzione] La lezione distingue di fatto osservazione e lettura evolutiva, ma non dà criteri per capire quando un comportamento resta fisiologico e quando diventa segnale di disagio.
+
+**5. Informazioni discriminanti.** Non presente in forma esplicita. [deduzione] Implicitamente: il contesto (presenza dei pari, video, social), la storia evolutiva dello studente, le transizioni in corso, come lo studente interpreta i propri risultati (attribuzioni).
+
+**6. Interpretazioni alternative ed errori tipici.**
+- Errore: leggere il comportamento rischioso come semplice trasgressione, superficialità o sfida all'adulto (slide 1, p. 10 e 13).
+- Errore: trattare il disagio corporeo come preoccupazione estetica.
+- Errore: identificare lo studente con i suoi errori o i suoi risultati.
+- Alternativa: il segreto adolescenziale è fisiologico (autonomia, differenziazione) ma espone anche a rischi (adescamento, manipolazione, gruppi problematici): stessa osservazione, due letture.
+
+**7. Strategie del docente.**
+- Fare: porre limiti e confini chiari *e* creare contesti relazionali significativi; essere «regolatore esterno» e «facilitatore dello sviluppo»; favorire riflessione metacognitiva (spostare l'attenzione dal risultato al processo); trattare l'errore come parte dell'apprendimento; offrire «permessi evolutivi» (valorizzare il pensiero critico, accogliere il confronto, offrire responsabilità, non definire lo studente attraverso gli errori, comunicare fiducia); curare accoglienza e continuità nelle transizioni e il dialogo con le famiglie; fare della scuola una «piazza educativa».
+- Non fare: iperproteggere, intervenire continuamente per ricordare, controllare, risolvere (→ mancata autoregolazione e responsabilità).
+- Conseguenze: lo stile attributivo rigido alimenta un circolo vizioso fallimento → sfiducia → minor partecipazione.
+
+**8. Soglie e rinvii.** Non presente. La lezione non indica quando coinvolgere famiglia, referente, servizi o sanità, né cita norme o protocolli. [deduzione] Lacuna rilevante per la grammatica: la lezione è di cornice evolutiva.
+
+**9. Zone di incertezza.** Non dichiarate in modo esplicito. Unico accenno: i compiti di sviluppo «assumono forme differenti» secondo epoca, contesto e classe sociale.
+
+**10. Domande riflessive.** Non presenti in forma di domanda. Implicita nelle slide 1 (p. 18): «comprendere quale ruolo siamo chiamati ad assumere, come adulti, docenti e istituzioni educative».
+
+**11. Citazioni brevi.**
+- «spostare lo sguardo dal sintomo ai bisogni che esso esprime» (Materiale di studio, p. 2).
+- «Molti comportamenti adolescenziali non nascono semplicemente da mancanza di regole, superficialità o desiderio di sfida verso l'adulto» (Slide StreamYard 1, p. 10).
+
+**Note di verifica.** Il dato del Bambino Gesù viene da un'inchiesta giornalistica (Sky TG24), non da una fonte scientifica. Materiali dichiarati come prodotti con supporto di IA (immagini e revisione), sotto responsabilità dell'autrice.
+
+---
+
+### Scheda 4.2 — Alvau, «Manifestazioni del disagio giovanile: bullismo e cyberbullismo, ritiro sociale (Hikikomori), disturbi d'ansia, depressione e disturbi dell'alimentazione»
+
+*File FBK («SPG - Piattaforma»): Modulo4_Lezione4-2_Materiale.pdf, Modulo4_Lezione4-2_Slide1.pdf, Modulo4_Lezione4-2_Slide2.pdf, Modulo4_Lezione4-2_Slide3.pdf, Modulo4_Lezione4-2_Bibliografia.pdf, Modulo4_Lezione4-2_Caso1.pdf, Modulo4_Lezione4-2_Caso2.pdf.*
+
+**1. Identità.** Lezione 4.2, a cura di Maria Maddalena Alvau (psicologa dell'emergenza, psicologa e formatrice a scuola, docente di sostegno). Link: https://dipendenze.indire.it/mod/page/view.php?id=2800. Materiali letti: Materiale di studio (11 pp.), Slide StreamYard 1 «Bullismo e cyberbullismo, depressione, autolesionismo» (21 pp.), Slide StreamYard 2 «Ritiro sociale, Hikikomori, disturbi d'ansia» (20 pp.), PowerPoint «Disagio giovanile e disturbi della nutrizione e dell'alimentazione» (22 pp.). Video non trascritti. **Slide solo immagine:** le due slide «Ritiro sociale in classe: cosa fare?» (Linee di indirizzo Emilia-Romagna 2022, pp. 36–37) e le due slide con la scheda di rilevazione del Vademecum Lombardia 2025 sono state **lette come immagine** (render della pagina + screenshot): contenuto riportato sotto. Non letta: la slide dati Save the Children su amici e percezione del corpo.
+
+**2. Tesi centrale.** Il disagio giovanile è la difficoltà ad assolvere i compiti evolutivi in un sistema educativo frammentato (famiglia, scuola, pari, territorio «ognuno per conto proprio»). Se dura nel tempo può evolvere in disturbo (ansia, depressione, DNA, autolesionismo) o in devianza. La scuola ha un ruolo centrale nell'intercettarlo presto con l'osservazione sistematica e la segnalazione tempestiva, dentro procedure di istituto e in rete con famiglia e servizi.
+
+**3. Conoscenze validate.**
+- OMS 2025: 1 adolescente su 7 (10–19 anni) convive con un disturbo mentale, per lo più non diagnosticato né trattato.
+- Bullismo (Olweus 1993; L. 70/2024): aggressione o molestia reiterate; intenzionalità, persistenza, disequilibrio; forme dirette e indirette; luoghi poco sorvegliati; ruolo dei bystander. La definizione della L. 70/2024 include istigazione al suicidio o all'autolesionismo, minacce, ricatti, furti.
+- Cyberbullismo (L. 71/2017): definizione legale estesa (anche furto d'identità, trattamento illecito di dati, diffusione di contenuti riguardanti il minore o un familiare); caratteristiche: anonimato, pervasività senza limiti di spazio e tempo, diffusione rapida e non cancellabile, scarsa consapevolezza delle conseguenze, rilevanza penale. Tipologie: cyberstalking, impersonation, harassment, denigration, flaming, exclusion, happy slapping, trickery/outing.
+- Dati: oggetto di violenza le caratteristiche fisiche (50%), l'orientamento sessuale (40%), il genere (36%) (Ipsos/ActionAid 2023); nel 2025 hanno agito cyberbullismo 740.000 adolescenti (30%) (Relazione al Parlamento 2026); i ragazzi segnalano più delle ragazze (14% vs 9%).
+- Ritiro sociale vs hikikomori: il ritiro può essere temporaneo; l'hikikomori è isolamento completo, cronico, anche dai familiari. Tre stadi (Crepaldi 2026): disagio non sempre consapevole → chiusura graduale in casa e alterazione sonno-veglia → chiusura totale. Non è un disturbo ufficiale (APA 2022). Dato italiano 2025: circa 50.000 (2,1%) (Relazione al Parlamento 2026). Internet e videogiochi non sono necessariamente dipendenza: possono essere «mezzi lenitivi».
+- Disturbi d'ansia (DSM-5): elenco; rischio 2–3 volte maggiore nelle femmine; figli di genitori con disturbo d'ansia 2–4 volte; eventi traumatici come fattore di rischio. Differenza tra ansia fisiologica e disturbo: il disturbo compromette la vita sociale, scolastica, relazionale.
+- Depressione: in adolescenza il sintomo più evidente è l'umore irritabile per la maggior parte della giornata; DSM-5: disregolazione dell'umore dirompente, depressivo maggiore, persistente.
+- DNA: oltre 3 milioni di persone in Italia; esordio in adolescenza; scarsa consapevolezza di malattia e poca motivazione a guarire; prima la diagnosi, più rapido il recupero.
+- Autolesionismo (solo slide): «cresciute del 75% negli ultimi dieci anni»; circa 1 adolescente su 5 in Europa; difficile da individuare; condotta diretta e indiretta (fonti non indicate nella slide).
+
+**4. Segnali osservabili vs interpretazioni.**
+- *Osservabili (vittima di bullismo):* dolori addominali, cefalea; disturbi del sonno, incubi, attacchi d'ansia; problemi di concentrazione; calo del rendimento; riluttanza ad andare a scuola; isolamento; difficoltà a raccontare.
+- *Osservabili (ritiro):* evitamento, alterazione sonno-veglia, stanchezza, assenze → abbandono scolastico.
+- *Osservabili (depressione):* umore irritabile per gran parte della giornata.
+- *Aree di osservazione a scuola:* presentazione fisica, sfera emotiva, relazionale e sociale, scolastica, culturale, domestica.
+- *Interpretazioni:* gli stessi segnali (mal di pancia, calo, riluttanza ad andare a scuola) sono attribuiti al bullismo; la scuola vissuta negativamente «dietro si può nascondere una storia di bullismo». [deduzione] La lezione elenca segnali comuni a più quadri (bullismo, ansia, ritiro, depressione) senza dire come distinguerli: buon materiale per la mossa «proporre alternative».
+- Metodo: l'osservazione deve essere «sistematica, ripetuta nel tempo, trasversale e registrata», con griglie (Vademecum Lombardia 2025).
+
+**5. Informazioni discriminanti.**
+- Bullismo: intenzionalità, persistenza, disequilibrio di potere (le tre caratteristiche fanno la differenza dal conflitto).
+- Ansia: proporzione e persistenza della paura; compromissione della vita quotidiana.
+- Ritiro vs hikikomori: durata, completezza dell'isolamento (anche dai familiari), stadio.
+- Internet nel ritiro: uso «lenitivo» vs dipendenza.
+- [deduzione] Non c'è una lista di domande da porre: le griglie del Vademecum, che probabilmente la contengono, non sono leggibili.
+
+**6. Interpretazioni alternative ed errori tipici.**
+- Leggere uso di internet/videogiochi in un ragazzo ritirato come dipendenza (può essere un mezzo lenitivo).
+- Confondere ansia fisiologica e disturbo d'ansia.
+- Hikikomori: errori sconsigliati = trattarlo come un malato, giudicarlo, fare pressione perché torni a scuola.
+- [deduzione] Lettura del bullismo come conflitto tra pari se non si verificano i tre criteri.
+
+**7. Strategie del docente.**
+- Ritiro/hikikomori, comportamenti consigliati (Hikikomori Italia): riconoscerne la sofferenza; allentare la pressione di realizzazione sociale; cercare il confronto; interpretare il problema a livello sistemico; responsabilizzare; essere trasparenti; spezzarne la routine; focalizzarsi sul benessere. Sconsigliati: iperprotezione o assistenzialismo, azioni coercitive, trattarlo come un malato, giudicarlo, pressarlo perché torni a scuola o veda gli amici.
+- Bullismo/cyberbullismo, azioni di istituto: riferimenti a condotte e sanzioni nel Patto di corresponsabilità, nel PTOF e nel Regolamento; codice interno di procedure; sensibilizzazione; uso consapevole delle tecnologie; nomina del Referente antibullismo e del Team antibullismo e per l'emergenza; lavorare sui gruppi e sui contesti, non solo sul singolo.
+- Disagio constatato (Vademecum Lombardia): informare e confrontarsi con il Dirigente; alleanza con la famiglia; strategie in classe; sostegno al percorso con i servizi del territorio; **documentare per iscritto** tutto il processo (fascicolo, verbali scuola-famiglia-servizi, registro elettronico).
+- Conseguenze: il disagio che dura «porterà all'aggravamento»; il trattamento dei DNA è lungo, la tempestività conta.
+
+**7-bis. Procedura per il ritiro sociale (slide-immagine, Linee di indirizzo Emilia-Romagna 2022, pp. 36–37).** Catena: l'insegnante nota le assenze → confronto nel Consiglio di classe con verifica periodica di assenze «costanti, ripetute, immotivate» → il Coordinatore segnala al Dirigente → si confronta con l'operatore dello spazio d'ascolto (se presente) → convoca famiglia e studente («per capire quale impedimento alla frequenza») → il Dirigente, in accordo con la famiglia, comunica ai servizi territoriali → interventi educativi (servizi aggregativi, laboratori, servizi a domicilio, associazionismo) → servizi psicologici per adolescente e famiglia → eventuale invio ai servizi specialistici (Neuropsichiatria infantile). Criterio di gravità: **numero di assenze basso = intervento precoce, gravità minore; alto = intervento tardivo, gravità maggiore**; più osservazione di difficoltà relazionali pregresse con i pari. Quattro azioni: (1) strategie interne per favorire la frequenza — si attiva sempre, «a volte è sufficiente»; (2) progetto di intervento educativo — sempre; (3) se sono già attivi servizi sanitari, coordinarsi; (4) nuova presa in carico sanitaria se: alto numero di assenze, riduzione della socialità extrascuola, problemi familiari, eventi traumatici. Tutte le azioni «in alleanza con la famiglia».
+
+**7-ter. Scheda di rilevazione degli indicatori di criticità (Vademecum Lombardia 2025, slide-immagine).** Colonne: indicatore | presente in forma generalizzata/costante | occasionalmente presente | **chi osserva** | **contesto di osservazione**. Esempi — A) presentazione fisica: malnutrizione, cure sanitarie inadeguate, abbigliamento inadeguato o trascurato, problemi sensoriali non curati, sonnolenza in classe; B) sfera comportamentale: aggressività verso altri (incluso bullismo), prevaricazione fisica e psicologica, incapacità di seguire norme di convivenza, oppositività, crudeltà verso animali, vandalismo e piccola delinquenza, irrequietezza, rifiuto del contatto fisico, difficoltà attentive, bizzarrie comportamentali. [deduzione] La struttura della scheda (costante vs occasionale, chi osserva, in quale contesto) è già una «grammatica dell'osservazione» utilizzabile dal bot.
+
+**8. Soglie e rinvii.**
+- Norme citate: L. 71/2017 (cyberbullismo), L. 70/2024 (bullismo e cyberbullismo), Linee di orientamento MI 2021 (e DM 18/2021), Statuto delle studentesse e degli studenti, Direttiva 27/12/2012 (BES), L. 53/2003, L. 107/2015; Linee di indirizzo Emilia-Romagna 2022 sul ritiro sociale; Vademecum Garante Minori-USR Lombardia 2025; sportello MIM «ascoltaMI».
+- Figure: Dirigente scolastico, Referente antibullismo, Team antibullismo e per l'emergenza, famiglia, servizi sociali, sanitari, socio-sanitari, educativi.
+- **Soglia esplicita:** se i genitori non si rivolgono ai servizi nonostante le sollecitazioni, il Dirigente (o un delegato) può chiedere una consulenza ai Servizi sociali anche senza il consenso esplicito dei genitori (Vademecum Lombardia).
+- Il cyberbullismo ha conseguenze penali (MI 2021). [deduzione] La lezione non descrive la procedura di segnalazione L. 71/2017 (ammonimento, richiesta di oscuramento al gestore/Garante, informazione ai genitori): è citata la legge ma non il «cosa fare passo per passo».
+- Nessuna soglia di invio sanitario per autolesionismo, ansia, depressione, DNA, oltre a «cogliere i sintomi influenza il decorso».
+
+**9. Zone di incertezza.** L'hikikomori «non è ancora stato riconosciuto come un disturbo ufficiale»; la maggior parte dei disturbi mentali adolescenziali resta non diagnosticata; l'autolesionismo è «condotta difficile da individuare».
+
+**10. Domande riflessive.** «E gli adolescenti cosa pensano?» (Materiale di studio, p. 6), con «Non parlate di noi senza di noi» (Save the Children 2025). Nessun'altra.
+
+**11. Citazioni brevi.**
+- «l'osservazione: sistematica, ripetuta nel tempo, trasversale e registrata» (PowerPoint, p. 15).
+- «Ognuno di noi ce la può fare…ma mai da solo!» (Slide StreamYard 2, p. 16; attribuita dall'autrice a Mark Zuckerberg).
+
+**Note di verifica.**
+- «Autolesionismo cresciuto del 75% negli ultimi dieci anni»: lo stesso «75%» già segnalato in D'Avanzo (Modulo 3); senza fonte nella slide.
+- «Il 44,9% ha avuto almeno una volta un pensiero suicida» (PowerPoint, p. 9; fonti indicate in blocco: Relazione al Parlamento 2026 e Save the Children 2025): dato molto alto, senza fascia d'età né definizione → da verificare prima di usarlo.
+- Dati sul cyberbullismo: «740.000 (30%)» chi agisce; «1.120.000 (45%)» vittime di offese o diffusione di contenuti online — percentuali su campioni diversi.
+- Hikikomori: «90% maschi, figli unici, estrazione medio-alta, 14–30 anni» viene da Moretti 2010 (contesto giapponese): non va generalizzato all'Italia. La slide dice «sembra colpire maggiormente il sesso maschile».
+- Citazione finale attribuita a Mark Zuckerberg: attribuzione dubbia.
+- Il titolo della lezione nomina i DNA ma il tema autolesionismo compare solo nelle slide; il materiale di studio non lo tratta.
+
+---
+
+### Scheda 4.3 — Cordisco, «Disagio giovanile e dipendenze nel modello relazionale. Osservare, interpretare, prevenire»
+
+*File FBK («SPG - Piattaforma»): Modulo4_Lezione4-3_Materiale.pdf, Modulo4_Lezione4-3_Slide1.pdf, Modulo4_Lezione4-3_Slide2.pdf, Modulo4_Lezione4-3_Slide3.pdf, Modulo4_Lezione4-3_Bibliografia.pdf, Modulo4_Lezione4-3_Caso1.pdf, Modulo4_Lezione4-3_Caso2.pdf.*
+
+**1. Identità.** Lezione 4.3 («Correlazione tra disagio giovanile, fattori di stress e rischio di sviluppare dipendenze: modelli teorici e dati di ricerca»), a cura di Isabella Cordisco (sociologa e pedagogista, Università Pontificia Salesiana). Link: https://dipendenze.indire.it/mod/page/view.php?id=2801. Materiali letti: Materiale di studio (13 pp.), Slide StreamYard 1 «Osservare dati e fonti» (21 pp.), Slide StreamYard 2 «Interpretare stress e risorse» (20 pp.), PowerPoint 3 «Prevenire con i beni relazionali» (21 pp.). Video non trascritti. Alcune infografiche sono solo immagine (es. «Il metodo relazionale per la scuola», «La lettura relazionale del rischio: sfide e risorse», «Uno strumento di lettura relazionale»).
+
+**2. Tesi centrale.** Il rischio di dipendenza non è una proprietà del ragazzo né un effetto automatico del contesto: emerge dall'equilibrio o dallo squilibrio tra **sfide** e **risorse** nelle relazioni concrete. Una risorsa protegge solo se il ragazzo può riconoscerla, accedervi e usarla dentro una relazione significativa. Prevenire significa generare «beni relazionali» (fiducia, riconoscimento, appartenenza, reciprocità, responsabilità condivisa, senso). Il docente non fa diagnosi: formula **ipotesi educative relazionali**.
+
+**3. Conoscenze validate.**
+- Modello relazionale (Donati 1991; Carrà Mittini 2008) e società del rischio (Beck 1986/2000): «rischio = equilibrio/squilibrio tra sfide e risorse».
+- Tre letture riduttive (Archer 1995): individualizzante («dentro» il giovane, rischio di colpevolizzare); strutturale/familista («fuori», il giovane come prodotto del contesto); multidimensionale non relazionale (lista di fattori senza capire come interagiscono). Variante: lettura adulto-centrica (il giovane come soggetto da regolare).
+- Le dipendenze possono essere lette come risposte disfunzionali: ridurre l'ansia, anestetizzare emozioni, colmare un vuoto, cercare appartenenza, compensare fallimento o esclusione, ottenere riconoscimento, fuggire da pressioni.
+- Il disagio diventa più rischioso quando resta senza ascolto, si prolunga, si associa a isolamento, stress cronico, mancanza di riconoscimento.
+- Tempo protetto vs tempo non protetto (Donati 2003); protezione come controllo vs protezione come promozione.
+- Il digitale non è di per sé il problema: diventa rilevante quando assorbe tempo, riduce il sonno o sostituisce relazioni significative (OECD 2024).
+- Tre livelli di dati: contesto (ISTAT/BES, DPA, OMS, OCSE/PISA); adolescenti (ESPAD, ESPAD Italia, HBSC, GYTS, Toniolo); scuola (assenze, ritardi, sportello, note, clima, questionari anonimi, colloqui).
+- ESPAD Italia 2024 (studenti 15–19 anni, **secondo grado**): 58% ha provato almeno un prodotto con nicotina; 40% e-cig nell'ultimo anno; 76% alcol nell'ultimo anno; 12% psicofarmaci senza prescrizione; 57% ha giocato d'azzardo nell'ultimo anno. ESPAD europeo 2024: oltre 113.000 studenti di 15–16 anni in 37 Paesi; cresce la nicotina elettronica, cannabis in calo storico.
+- Riferimento a standard internazionali: UNODC-OMS 2018 (prevenzione), OMS-UNESCO 2021 (scuola promotrice di salute); Pasini 2017 (raccordo tra livello del caso e livello organizzativo).
+
+**4. Segnali osservabili vs interpretazioni.**
+- *Osservabili:* isolamento, calo del rendimento, irritabilità, assenze, uso eccessivo del digitale, disinteresse, conflitti, comportamenti trasgressivi, silenzi, rotture nel gruppo classe, «normalizzazione del rischio».
+- *Interpretazione:* il segnale «non va letto da solo» ma dentro la configurazione sfide-risorse-relazioni; la domanda è «quale funzione svolge quel comportamento nella vita del ragazzo?».
+- Distinzione esplicita tra uso **informativo** dei dati (che cosa dicono) e uso **educativo** (che cosa domandano alla scuola); i dati servono a «distinguere ciò che è documentato da ciò che è percepito».
+
+**5. Informazioni discriminanti** (domande guida esplicite della lezione):
+- Quali sfide stanno pesando? Quali risorse ci sono? Quali risorse non sono accessibili?
+- Quali relazioni proteggono? Quali espongono? Quale relazione manca? Quali sono sovraccariche?
+- Il giovane è solo destinatario di aiuto o soggetto attivo nella relazione?
+- Quale funzione svolge il comportamento?
+
+**6. Interpretazioni alternative ed errori tipici.**
+- Le spiegazioni semplici: «è colpa del ragazzo / della famiglia / della società / dei social / è un problema psicologico / è un insieme di tanti fattori». «Colgono qualcosa di vero, ma diventano deboli quando pretendono di spiegare tutto».
+- Errore anche sulle risorse: far ricadere tutto sul singolo (autostima, resilienza); pensare che basti mettere servizi intorno al ragazzo; elencare fattori protettivi senza capire come si connettono.
+- «Servono più relazioni» è un errore: conta la qualità (le relazioni possono sostenere o schiacciare, proteggere o esporre, generare fiducia o dipendenza).
+- Errore di letture impressionistiche o solo emergenziali.
+
+**7. Strategie del docente.**
+- Strumento in sei passaggi: **osservare** (senza ridurre) → **preoccuparsi** («senza allarmismo né minimizzazione») → **comprendere** (configurazione relazionale) → **condividere una finalità** (quale bene relazionale generare) → **attivare la rete** (consiglio di classe, famiglia, figure scolastiche competenti, pari significativi, servizi e terzo settore quando necessario) → **agire e riorientare** (interventi proporzionati, verificare gli effetti, cambiare se non funzionano).
+- Interpretare collegialmente i segnali; usare i dati interni della scuola; partecipare a ESPAD/HBSC.
+- Valutare non solo se il comportamento è diminuito, ma se sono cresciute fiducia, appartenenza, responsabilità, cooperazione tra adulti, capacità di riconoscere presto i segnali.
+- Non fare: solo controllo (sorvegliare, vietare, punire) → «adattamento esterno»; sostituirsi ai professionisti.
+
+**8. Soglie e rinvii.**
+- «Quando emergono segnali gravi o persistenti, l'insegnante non deve sostituirsi ai professionisti della cura, ma attivare le procedure interne e coinvolgere le figure competenti.» Soglia qualitativa (grave o persistente), senza criteri.
+- Rete esterna citata: ASL, SerD, consultori, enti locali, terzo settore; tavoli territoriali e Patti educativi.
+- Nessuna norma o protocollo specifico citato.
+
+**9. Zone di incertezza.** Il dato «non spiega da solo perché i fenomeni si producono»; il docente formula ipotesi, non diagnosi; l'intervento va verificato e riorientato se non produce cambiamento (incertezza dichiarata come metodo).
+
+**10. Domande riflessive.** Sì, molte (vedi voce 5). In più: «che cosa sta cambiando nella vita degli adolescenti? Quali fragilità emergono? Quali risorse restano invisibili?»; «quale bene relazionale manca e quale può essere generato?».
+
+**11. Citazioni brevi.**
+- «Il docente non formula diagnosi cliniche, ma ipotesi educative relazionali» (Materiale di studio, p. 5).
+- «Preoccuparsi significa riconoscere che la situazione chiede cura, senza allarmismo né minimizzazione» (Materiale di studio, p. 5).
+
+**Note di verifica.** I dati ESPAD Italia (nicotina, alcol, azzardo) riguardano studenti di 15–19 anni delle superiori: **non applicabili al primo grado** senza cautela. [deduzione] Per il bot è la lezione più vicina alla grammatica della conversazione: i sei passaggi e le domande guida sono quasi già delle mosse.
+
+---
+
+### Scheda 4.4 — Pinto, «Il ruolo della scuola nel riconoscimento precoce e nell'attivazione di percorsi di supporto per il disagio: buone pratiche e ricerca»
+
+*File FBK («SPG - Piattaforma»): Modulo4_Lezione4-4_Materiale.pdf, Modulo4_Lezione4-4_Slide1.pdf, Modulo4_Lezione4-4_Slide2.pdf, Modulo4_Lezione4-4_Slide3.pdf, Modulo4_Lezione4-4_Bibliografia.pdf, Modulo4_Lezione4-4_Caso1.pdf, Modulo4_Lezione4-4_Caso2.pdf.*
+
+**1. Identità.** Lezione 4.4, a cura di Simona Pinto (docente di matematica, formatrice INDIRE, EFT Campania; formazione in fisica, non clinica). Link: https://dipendenze.indire.it/mod/page/view.php?id=2802. Materiali letti: Materiale di studio (8 pp.), Slide StreamYard 1 «L'antenna della scuola: riconoscere precocemente il disagio» (18 pp.), Slide StreamYard 2 «Dalla rilevazione all'azione: protocolli e figure interne» (19 pp.), PowerPoint «Fare rete: percorsi di supporto e collaborazione con il territorio» (20 pp.). Molte slide sono solo immagine: le più operative (figure interne, quadro normativo, L. 70/2024, tre livelli di prevenzione, cosa non fare, rete dei servizi, ponte disagio-dipendenze) sono state **lette come immagine** (render + screenshot). Video non trascritti.
+
+**2. Tesi centrale.** «La scuola vede per prima»: grazie allo sguardo longitudinale può accorgersi presto del disagio, ma «riconoscere precocemente non è fare diagnosi: è accorgersi in tempo, insieme». Conta il **pattern, non l'episodio**. Poi la scuola **riconosce, orienta e accompagna — non cura**: attiva figure interne e procedure, coinvolge la famiglia, conosce la rete dei servizi «in tempo di pace» e non esce di scena quando i servizi prendono in carico. Riconoscere presto il disagio è già prevenzione delle dipendenze.
+
+**3. Conoscenze validate.**
+- Maturazione asimmetrica del cervello: emozioni, ricompensa, peso dei pari prima; corteccia prefrontale «verso metà dei 20 anni» (Blakemore 2018; Steinberg 2014).
+- Compiti evolutivi: autonomia, identità, relazioni e appartenenza, progetto di futuro. Principio: **vulnerabilità ≠ patologia**; riconoscere «quando la fatica diventa sofferenza che blocca lo sviluppo».
+- Meno della metà degli studenti italiani percepisce positivamente la propria salute, con ampio divario a sfavore delle ragazze (Galeotti et al. 2024, HBSC Italia 2022).
+- Tre livelli di prevenzione (Gordon 1983; Mrazek & Haggerty 1994): **universale** (tutta la scuola: clima, life skills, educazione digitale), **selettiva** (gruppi a rischio: classi in conflitto, studenti con fragilità note), **indicata** (singoli che già manifestano segnali, in raccordo con gli specialisti).
+- Evidenze: SEL con effetti da moderati a grandi su clima, aggressività, appartenenza (Durlak et al. 2011); peer mentoring → meno stress, peer learning → meno ansia (Pointon-Haas et al. 2023, ambito **universitario**); helper therapy (Riessman 1965); mental health literacy dei docenti → più conoscenza, meno stigma, più autoefficacia nell'identificare studenti a rischio (Prabhu et al. 2025, 20 studi).
+- Modelli: Finlandia «a strati»; *Let's Learn About Emotions* (512 bambini, 14 scuole, condotto dagli insegnanti; 8–12 anni); *Let's Talk about Children* (colloquio strutturato insegnante-genitori-bambino con diario di sviluppo, poi riunione di rete con i servizi se serve). Italia: PATHS (Morganti & Signorelli 2016), «La Banca del Tempo» (Schir 2020), IDSEL INDIRE, EDUISS ISS.
+- Ponte disagio → dipendenze: modelli dell'**automedicazione** (Khantzian 1997) e del **coping disfunzionale** (Lazarus & Folkman 1984).
+- Dato: calo storico di alcune sostanze ma crescita di uso problematico dei social, azzardo, benessere mentale fragile soprattutto tra le ragazze (ESPAD Italia 2024; ISS 2022). Ritiro sociale: «decine di migliaia» di studenti con tendenze all'isolamento (Mortali et al. 2023; Gruppo Abele/CNR-IFC 2023).
+
+**4. Segnali osservabili vs interpretazioni.** Quattro famiglie di segnali:
+- *Didattici:* calo del rendimento, assenze/ritardi, compiti non svolti, partecipazione che si spegne.
+- *Relazionali:* isolamento, cambio brusco di compagnie, conflitti nuovi, vittima o artefice di prese in giro.
+- *Emotivo-comportamentali:* irritabilità, apatia, tristezza persistente, ansia, scatti d'ira, rigidità/controllo eccessivo.
+- *Fisici:* stanchezza, sonnolenza, cambi nell'alimentazione, variazioni rapide di peso, trascuratezza, segni di autolesività («massima delicatezza»).
+- Criterio di lettura: **combinazione + persistenza + rottura rispetto alla linea di base personale**. Un episodio non basta.
+
+**5. Informazioni discriminanti.** I tre criteri del pattern: più segnali insieme? da quanto tempo? è un cambiamento rispetto a com'era lo studente prima? Più la ricomposizione nel consiglio di classe: «nessuno, da solo, ha il quadro completo».
+
+**6. Interpretazioni alternative ed errori tipici («le trappole dell'osservazione»).**
+- Normalizzazione: «è l'età, passerà».
+- Medicalizzazione eccessiva.
+- Effetto alone.
+- Bias di genere (Cosma et al. 2023).
+- «Chi non crea problemi può soffrire di più»: il disagio silenzioso viene ignorato. «Ciò che non fa rumore merita la stessa attenzione».
+
+**7. Strategie del docente.**
+- Osservare i cambiamenti nel tempo e condividerli nel consiglio di classe («riconoscere = processo collettivo e documentato»).
+- Figure interne: (1) **Coordinatore di classe** — raccoglie le osservazioni e le porta al consiglio; (2) **Referente bullismo e cyberbullismo** — coordina prevenzione e gestione, raccordo con il Dirigente; (3) **Team antibullismo e per l'emergenza** — prevenzione strutturata e situazioni urgenti; (4) **Sportello di ascolto psicologico**; (5) **Dirigente** — responsabilità e obblighi normativi. «Non risolvere da soli, ma innescare correttamente la procedura.» Domanda chiave: «e adesso, a chi mi rivolgo?».
+- Colloquio con lo studente: tempo e luogo riservati; aprire con l'osservazione concreta, non con un'etichetta; ascoltare tollerando i silenzi; **non promettere segretezza assoluta: la sicurezza viene prima**.
+- Alleanza con la famiglia: registro dell'alleanza, non dell'accusa («osservazioni, non verdetti»); Patto educativo di corresponsabilità, che nella formulazione aggiornata impegna scuola e famiglia anche all'emersione di uso/abuso di sostanze e dipendenze.
+- Documentare: segnalazione interna + verbalizzazione essenziale = «memoria della scuola»; riservatezza (dati sensibili di un minore).
+- **Cosa la scuola non deve fare:** diagnosi improvvisate; indagini oltre il proprio ruolo; esporre lo studente davanti alla classe; colloquio-interrogatorio. «L'insegnante non diagnostica e non cura: accoglie, osserva, orienta.»
+- Rete: mappare i servizi «in tempo di pace» (chi sono, come si accede, referenti). Orientare non è «scaricare». Continuità educativa: presa in carico dei servizi ≠ uscita di scena della scuola (canale aperto, didattica flessibile). Ritiro: «un contatto, un compito sostenibile, un riferimento adulto stabile».
+- Prevenzione universale: SEL nel curricolo (educazione civica), peer education ben preparata (contenuti, comunicazione, confini, ascolto), ricerca-azione; cura del benessere del docente stesso.
+- Rischio dell'inerzia: «Avevo capito che qualcosa non andava, ma non sapevo cosa fare».
+
+**8. Soglie e rinvii.**
+- Soglia generale: «Esiste un punto oltre il quale serve l'intervento specialistico» (non quantificato); prevenzione **indicata** = singoli con segnali, in raccordo con specialisti.
+- Norme: **L. 71/2017** (tutela dal cyberbullismo; istituisce il referente); **L. 70/2024** (estende al bullismo in presenza; tre novità: **codice interno** d'istituto per prevenzione e contrasto; **tavolo permanente** di monitoraggio con studenti, docenti, famiglie, esperti; **obblighi del dirigente**: informare le famiglie e attivare le procedure, privilegiando percorsi educativi e riparativi); Linee di orientamento MI 2021 (DM 18/2021); Nota MIM prot. 121 del 20/01/2025 sugli adempimenti L. 70/2024. Piattaforma ELISA (formazione referenti), Generazioni Connesse.
+- Servizi: **NPIA** (valutazione e presa in carico di disturbi neuropsichici in età evolutiva: ansia, depressione, DCA, ritiro sociale); **Consultori familiari** (ascolto a bassa soglia per adolescenti e famiglie); **CSM** (quadri clinici complessi); **Ser.D.** (sostanze e comportamenti); **Terzo settore** (es. ritiro sociale e famiglie); **Linea 114 Emergenza infanzia** (ascolto e segnalazione).
+- Riservatezza vs sicurezza: non promettere segreto assoluto.
+
+**9. Zone di incertezza.** Il punto oltre il quale serve lo specialista non è definito. Le evidenze sul peer support vengono in gran parte da studenti universitari. Il dato sul ritiro è vago («decine di migliaia»).
+
+**10. Domande riflessive.** «E adesso, a chi mi rivolgo?». Implicite: lo studente che «non crea problemi» sta bene?
+
+**11. Citazioni brevi.**
+- «Conta il pattern, non l'episodio» (Slide StreamYard 1, p. 11).
+- «Non promettere segretezza assoluta: la sicurezza viene prima» (Slide StreamYard 2, p. 11).
+
+**Note di verifica.** Le evidenze su peer mentoring (Pointon-Haas 2023, Harra & Vargas 2024) riguardano studenti **universitari**: la lezione lo dice, ma il trasferimento al primo grado è un'estrapolazione. [deduzione] È la lezione che colma meglio la lacuna dei moduli 1–3 su protocolli, figure e norme: utile fonte per le mosse «riconoscere quando servono altre figure» e per i contenuti procedurali che scrive Learnis.
+
+
+# Lezioni primo grado — Modulo 4 — Collegamento lezione ↔ casi
+
+
+*Casi letti dal testo integrale. . Mosse = elenco Doc 1 §5.3. Il collegamento caso → lezione è **scritto nella piattaforma**; il collegamento caso → contenuto/mossa è **[deduzione]** di Learnis, salvo dove cito il testo del caso.*
+
+---
+
+## Tabella
+
+| Caso | Lezione | Cosa il caso mette alla prova (della lezione) | Mosse della grammatica attivate | Legame | Note |
+|---|---|---|---|---|---|
+| **P30** — Mastroianni 1 «Registro elettronico: quando il controllo ostacola il processo evolutivo di separazione-individuazione» (Marco, II media; negli ultimi mesi rendimento discontinuo e «una certa inquietudine»; un'insufficienza in matematica compare subito sul registro; la madre scrive alla docente mentre Marco è ancora a scuola; i genitori decidono ripetizioni e un mese senza videogiochi prima che lui rientri) | 4.1 Mastroianni | **Separazione-individuazione**; iperprotezione e controllo genitoriale (la lezione cita proprio registro elettronico e geolocalizzazione); errore come processo, non come voto; metacognizione | **Promuovere la revisione di una posizione** (è la scuola che deve chiedersi quando e come pubblicare i voti: domanda del caso «La pubblicazione immediata del voto rappresenta sempre la scelta più educativa?») · **Confrontare strategie** (controllo vs accompagnamento; patto sul registro) · **Anticipare conseguenze** (meno autonomia e responsabilità; il voto vissuto come «delusione nei confronti degli adulti») · **Proporre interpretazioni alternative** (il caso elenca possibili cause dell'insuccesso: comprensione, organizzazione dello studio, tempo, ansia da prestazione, procedure) | **Diretto** con la lezione; **debole** per il perimetro | Nessuna dipendenza (i videogiochi sono solo la punizione), nessun bullismo, nessun rinvio. Il soggetto del caso è **l'organizzazione** (scuola e famiglia), non uno studente a rischio. [deduzione] **Elemento trascurato dal caso stesso:** «inquietudine» e calo «negli ultimi mesi» non vengono mai esplorati → ottimo spunto per la mossa «evidenziare elementi trascurati». **Candidato a caso di controllo a basso rischio.** Esito non narrato. |
+| **P31** — Mastroianni 2 «"Ma stavamo solo scherzando"» (Francesco, 13 anni, II C, voce molto bassa; imitazioni, soprannome «Sussurrino», oggetti nascosti, foto scattate di nascosto e modificate in una chat WhatsApp; spettatori che ridono o tacciono; poi partecipa meno e ha mal di testa e mal di pancia prima della scuola; si confida con il **tutor educativo di classe**) | 4.1 Mastroianni (il caso: «coerente con il modulo» per il ruolo del gruppo dei pari) — ma **i contenuti operativi sono di Alvau (4.2) e Pinto (4.4)** | 4.1: bisogno di appartenenza, sensibilità al rifiuto, autonomia di giudizio dal gruppo. 4.2: criteri del bullismo (intenzionalità, ripetizione, asimmetria) e cyberbullismo. 4.4: figure interne, Team antibullismo, disagio silenzioso | **Richiedere informazioni discriminanti** (il caso dà i criteri per distinguere scherzo, conflitto, bullismo e cyberbullismo: intenzionalità, ripetizione, squilibrio di potere, possibilità di difesa, uso del digitale) · **Introdurre un controesempio** («è solo uno scherzo») · **Evidenziare elementi trascurati** (gli **spettatori**; i segnali somatici prima della scuola; domanda del caso: «Quali segnali avrebbero potuto favorire un riconoscimento precoce?») · **Riconoscere quando servono altre figure** (tutor → coordinatore e consiglio di classe → **Team antibullismo** → famiglie di tutti gli studenti coinvolti) · **Confrontare strategie** (percorso riparativo; sanzioni «non esclusivamente sanzionatorie»; laboratori sulla classe) | **Parziale** con 4.1; **diretto** con 4.2 e 4.4 | **Il caso di bullismo + cyberbullismo più completo del primo grado finora**: criteri espliciti, spettatori, chat, Team antibullismo, famiglie. **Lacune:** (a) le foto modificate circolano in chat, ma il caso **non dice nulla** su rimozione dei contenuti, richiesta di oscuramento, informazione ai genitori secondo la L. 71/2017 (la legge è solo nella bibliografia, tramite le Linee di orientamento) [deduzione: la stessa lacuna della lezione 4.2]; (b) nessun invio sanitario per i sintomi somatici. Il docente di classe non si accorge di nulla: emerge tutto dal tutor [deduzione: esempio del «disagio che non fa rumore» di Pinto]. Esito: attivazione narrata, risultati no. |
+| **P02** — Alvau 2 «Quando il bullismo entra nelle nostre classi: come riconoscerlo» (Sofia, II media, certificazione L. 104 per «disturbo d'adattamento con chiusura», 16 ore di sostegno; dal secondo quadrimestre assenze **soprattutto il lunedì e verso il fine settimana**; con l'insegnante di sostegno racconta biglietti offensivi nello zaino, frasi denigranti, disegni strappati; il consiglio di classe si divide) | 4.2 Alvau | Bullismo: definizione e segnali della vittima (riluttanza ad andare a scuola, assenze); azioni d'istituto; Referente antibullismo; codice interno (L. 70/2024); alleanza con la famiglia | **Proporre interpretazioni alternative / introdurre un controesempio** (nel consiglio «alcuni pensano che inizi ad essere indietro rispetto al programma, altri sminuiscono»; il padre attribuisce tutto alla certificazione) · **Evidenziare elementi trascurati** (le assenze in giorni ricorrenti) · **Riconoscere quando servono altre figure** (consiglio diviso → **Dirigente** → **Referente antibullismo** «(L.71/2017)» → famiglie; sanzioni del **codice interno**) · Confrontare strategie (intervento su vittima, autori e due classi) | **Diretto** | **Primo caso del primo grado con Dirigente + Referente antibullismo + codice interno** in azione. Le divergenze nel consiglio di classe sono le **trappole dell'osservazione** di Pinto (normalizzazione, minimizzazione) e la frase del padre è una **spiegazione nominale** (Lombardo, modulo 3): «è la certificazione». **Cautele:** (a) **esito narrato e positivo** → rischio di leggere il caso come «problema → soluzione» (vincolo 9); (b) [deduzione] la soluzione principale è **spostare la vittima** di sezione: è una scelta dell'autrice, non una raccomandazione trasferibile, e va in tensione con «lavorare sui gruppi e sui contesti, non solo sul singolo» della lezione; (c) le domande per il corsista sono generiche (esperienze personali); (d) in bibliografia c'è un fumetto sull'hikikomori, non pertinente. |
+| **P03** — Alvau 3 «Celeste, i suoi sogni e una diagnosi di disturbo della nutrizione e dell'alimentazione» (12 anni, II media, PDP per attenzione e rendimento; genitori separati, padre con abuso di sostanze e ricadute, madre che la svaluta; da dicembre assenze crescenti, salta verifiche, **perde peso, maglioni larghi, niente merenda, viso scavato**) | 4.2 Alvau | DNA (esordio in adolescenza; prima la diagnosi, più rapido il recupero); procedura del Vademecum Lombardia (dirigente, famiglia, servizi, documentare) | **Riconoscere quando servono altre figure** (docenti → consiglio di classe → **Dirigente** → incontro scuola-genitori-**servizi sociali** (presente solo la madre) → **medico** → **ambulatorio per i DNA**) · **Distinguere osservazione e inferenza** (il titolo dice «diagnosi», ma il testo narra solo visita e invio; la «Proposta di riflessione» attribuisce cause teoriche che il caso non mostra) · Evidenziare elementi trascurati (vedi note) | **Diretto** | **Caso di soglia** (resta nel laboratorio). Percorso di rinvio tra i più completi del corpus. [deduzione] **Elementi trascurati dal caso:** (a) Celeste si confida con due docenti giovani, ma **nessuno parla con lei** dei cambiamenti: il piano passa sopra la sua testa; (b) il **padre con abuso di sostanze** è un fattore di rischio familiare non discusso; (c) la soglia della lezione («consulenza ai servizi sociali anche senza consenso dei genitori») qui non serve perché la madre partecipa, ma il padre è assente: il caso non lo tratta; (d) chi è «il medico» e con quale consenso viene informato non è detto. Il bot **non** deve guidare il docente a verificare peso o alimentazione. Domande per il corsista generiche. Esito: aperto dopo l'invio. |
+| **P18** — Cordisco 1 «Uso problematico del digitale e ritiro relazionale: intervento sul singolo studente» (Andrea, II media; **da due mesi** partecipa meno, compiti irregolari, stanco al mattino, evita l'intervallo, parla spesso di videogiochi; richiamato, risponde irritato o tace; la famiglia conferma molte ore di giochi online) | 4.3 Cordisco | **I sei passaggi** (osservare → preoccuparsi → comprendere → finalità condivisa → rete → agire e riorientare); rischio = squilibrio sfide/risorse; **funzione** del comportamento; il digitale «non è di per sé il problema» | **Distinguere osservazione e inferenza** («Il messaggio da evitare è "Andrea è dipendente dai videogiochi"») · **Proporre interpretazioni alternative** (funzioni possibili: svago, fuga, appartenenza, riconoscimento, gestione dell'ansia, contatto con amici) · **Richiedere informazioni discriminanti** (il segnale riguarda alcune discipline, alcuni momenti o tutta l'esperienza scolastica?) · **Anticipare conseguenze** (richiamo disciplinare o «togliere il computer» → opposizione, vergogna, isolamento) · **Riconoscere quando servono altre figure** (soglia condizionale: «grave sofferenza, autolesionismo o rischio per la sicurezza» → procedure immediate e specialisti; sportello con il consenso della famiglia) · **Esplicitare il grado di incertezza** («sembrano», «forse») · **verifica a 4–6 settimane** con riorientamento | **Diretto**, forte | **Uno dei casi più vicini al prototipo di tutto il corpus del primo grado**: è la lezione 4.3 applicata passo per passo, con causa aperta, ipotesi multiple, soglia condizionale e **soglia temporale di rivalutazione**. **Limite («chi sa che cosa»):** le sfide di Andrea (difficoltà scolastiche, paura del giudizio, fatica a inserirsi) sono dette dal narratore senza dire come la scuola le conosce [deduzione: buon punto per «chiedere evidenze»]. Esito non narrato. |
+| **P19** — Cordisco 2 «Dal clima di classe fragile alla prevenzione dei comportamenti a rischio» (II media, 24 alunni; sottogruppi rigidi, ruoli dominanti, battute svalutanti, esclusioni dai lavori di gruppo, messaggi offensivi nella chat di classe; uso serale dei dispositivi, curiosità per vaping e sfide online; ogni docente interviene sul singolo episodio) | 4.3 Cordisco | I sei passaggi **a livello di organizzazione** (Pasini 2017); tre letture riduttive; dati interni della scuola | **Proporre interpretazioni alternative** (doppio errore esplicito: «individuare pochi colpevoli» vs «tutto dipende dal gruppo») · **Richiedere informazioni discriminanti** (quando, in quali momenti, chi è più esposto, quali spazi sono meno presidiati, quali episodi passano dal digitale) · **Promuovere la revisione di una posizione** (i docenti intervengono solo sugli episodi visibili, in modo incoerente) · **Riconoscere quando servono altre figure** (rete: dirigente, **referente bullismo/cyberbullismo**, referente benessere, rappresentanti dei genitori, eventuale psicologo) · **verifiche ogni 3–4 settimane** | **Diretto** | **Unico caso del modulo a livello di classe**, non di singolo studente. [deduzione] **Tensione con 4.2:** esclusioni ripetute e chat usate «per escludere o provocare» potrebbero essere bullismo o cyberbullismo, ma il caso **non chiede mai** di verificarlo con i criteri (intenzionalità, ripetizione, squilibrio) né cita codice interno o L. 71/2017 → buono per la mossa «è un problema di clima o ci sono vittime precise?». Vaping ed energy drink sono **esempi da osservare**, non episodi. Nessuna soglia individuale. Esito atteso, non osservato. |
+| **P38** — Pinto 1 «Integrazione del Social-Emotional Learning (SEL) in Educazione Civica» (il collegio di una scuola di provincia riprogetta educazione civica con le 5 competenze SEL; laboratori, 20 minuti settimanali di dialogo, rubriche, questionario anonimo; esiti positivi riferiti) | 4.4 Pinto | **Prevenzione universale**; SEL (Durlak 2011); educazione civica come contenitore | **Confrontare strategie** (lezione frontale vs laboratorio) · **Mettere in relazione con conoscenze validate** (Durlak) | **Diretto** con la parte di prevenzione universale; **debole** per la grammatica | **Non c'è uno studente né una decisione sul singolo**: è un progetto d'istituto. Non allena il cuore della lezione 4.4 (riconoscimento precoce). [deduzione] **Elemento trascurato:** nei dialoghi settimanali «diversi studenti» esprimono «conflitti familiari», ma il caso non dice che cosa fa il docente con queste confidenze: qui servirebbe la regola di Pinto «non promettere segretezza assoluta». Esiti senza dati numerici. Possibile **caso di controllo a basso rischio** (G1). |
+| **P39** — Pinto 2 «Peer Education come strategia di prevenzione del bullismo» (in due anni più conflitti, bullismo verbale e cyberbullismo, ansia soprattutto nelle ragazze di prima e seconda; 12 studenti di terza formati per 12 ore; «spazi di ascolto» settimanali guidati dai pari; supervisione di un docente con formazione in counseling) | 4.4 Pinto | Peer education ben preparata (contenuti, confini, ascolto, **protocolli di escalation**); prevenzione selettiva; evidenze (universitarie) | **Riconoscere quando servono altre figure** (domanda del caso: che cosa fa il supervisore se un peer educator riferisce un compagno **a rischio di autolesionismo**? quali confini del ruolo?) · Confrontare strategie (riunioni condotte da adulti vs spazi tra pari) · **Chiedere evidenze** (in negativo: «riduzione delle segnalazioni» e miglioramenti riferiti senza dati) | **Diretto** con la parte sulla peer education; **parziale** per la grammatica | Il caso stesso dichiara che le evidenze sul peer support vengono **da studenti universitari**. [deduzione] «Meno segnalazioni di bullismo» può voler dire meno bullismo **oppure** meno denunce: buon esempio per «chiedere evidenze». Bullismo e cyberbullismo a livello di scuola, ma **nessun referente, Team, codice interno o L. 71/2017**, che pure la lezione 4.4 elenca. Il rischio autolesionismo è solo **ipotetico** (domanda finale): caso di soglia se usato. Esito narrato positivo. |
+
+---
+
+## Contenuti delle lezioni che nessun caso del Modulo 4 allena [deduzione]
+
+- **4.1 Mastroianni:** neurosviluppo e cervello «in costruzione»; **transizioni tra cicli scolastici** (nessun caso, eppure il primo grado ne ha due: ingresso in prima e passaggio alle superiori); **disagio corporeo e mentalizzazione del sé corporeo** (solo P03, ma letto con Alvau); **challenge rischiose davanti ai compagni**; **segreto adolescenziale e adescamento online**; falso Sé; stili attributivi (solo accennati in P30).
+- **4.2 Alvau:** **ritiro sociale e hikikomori** con la procedura Emilia-Romagna (numero di assenze basso/alto, quattro azioni): nessun caso (P18 è «ritiro relazionale» ma letto con Cordisco); **ansia, depressione (umore irritabile), autolesionismo**: nessun caso; **scheda di rilevazione** del Vademecum (costante/occasionale, chi osserva, in quale contesto): nessun caso; **consulenza ai servizi sociali senza consenso** dei genitori: nessun caso la usa; **procedura del cyberbullismo** (rimozione/oscuramento dei contenuti, informazione alle famiglie): nessun caso, nemmeno P31 dove le foto modificate circolano.
+- **4.3 Cordisco:** uso dei **dati esterni** (ESPAD, HBSC) per leggere la situazione: nessun caso; P19 usa solo dati interni.
+- **4.4 Pinto:** **colloquio con lo studente** (luogo riservato, aprire con il fatto, non promettere segretezza): nessun caso lo mostra; **trappole dell'osservazione**: normalizzazione e minimizzazione in P02, disagio silenzioso in P31, **bias di genere** in nessun caso; **mappa dei servizi** (NPIA, consultorio, CSM, SerD, Linea 114): solo P03 (servizi sociali, medico, ambulatorio DNA); **continuità educativa dopo la presa in carico dei servizi**: nessun caso; **documentare per iscritto** (verbali, fascicolo): nessun caso lo mette in scena.
+
+## Mosse della grammatica che nessun caso del Modulo 4 allena (o allena poco) [deduzione]
+
+| Mossa | Copertura nel Modulo 4 |
+|---|---|
+| Restituire sinteticamente il percorso di ragionamento | **Nessun caso** (come nei moduli 1–3): è un comportamento del bot. |
+| Chiedere evidenze | **Debole.** Solo «in negativo»: P39 (risultati senza dati), P18 (sfide dette dal narratore), P03 (titolo «diagnosi» senza diagnosi). |
+| Esplicitare il grado di incertezza | **P18** (linguaggio ipotetico, causa aperta); in parte P19. |
+| Introdurre un controesempio | **P31** («è solo uno scherzo»), **P02** (il consiglio di classe diviso; «è la certificazione»). |
+| Promuovere la revisione di una posizione | **P30** (la scuola rivede i tempi del registro), **P19** (i docenti che intervengono solo sugli episodi). |
+| Riconoscere quando servono altre figure | **Buona in 5 casi:** P02 (dirigente + referente antibullismo + codice interno), P31 (tutor → consiglio → Team antibullismo), P03 (dirigente → servizi sociali → medico → ambulatorio), P18 (soglia condizionale + verifica a 4–6 settimane), P19 (rete + verifica ogni 3–4 settimane). Ipotetica in P39. **Assente** in P30 e P38. |
+
+---
+
+## Sintesi per la grammatica [deduzione]
+
+- **Casi più forti per il prototipo:** **P18** (il metodo dei sei passaggi su un singolo studente: ipotesi multiple, soglia condizionale, **rivalutazione a 4–6 settimane**); **P31** (bullismo + cyberbullismo con criteri espliciti, spettatori e Team antibullismo); **P02** (bullismo con dirigente, referente e codice interno; consiglio di classe diviso); **P19** (lo stesso metodo a livello di classe). **P03** come caso di soglia per il **rinvio sanitario**.
+- **Coppie di confronto:** **P18 ↔ P21** (digitale e ritiro: Andrea con verifica a 4–6 settimane, Sofia con verifica a 6 settimane; in entrambi l'uso dello schermo è **riferito dalla famiglia**); **P31 ↔ P49** (stessa struttura: vittima con una fragilità nella voce, gruppo che asseconda, chat — **con** protocollo e Team in P31, **senza** in P49); **P02 ↔ P31** (bullismo: spostare la vittima vs lavorare sul gruppo e sugli spettatori); **P18 ↔ P19** (stesso metodo: singolo vs classe).
+- **Il modulo colma in parte la lacuna dei moduli 1–3:** P02 e P31 sono i **primi casi del primo grado** con **referente/Team antibullismo, dirigente e codice interno**. Resta scoperta la **procedura specifica del cyberbullismo** (contenuti online da rimuovere, L. 71/2017), sia nelle lezioni sia nei casi → da coprire con i 30 casi Learnis e da verificare nel Modulo 6 (lezione 6.4, politiche e regolamenti).
+- **Casi da usare con cautela:** **P38** e **P39** (progetti d'istituto con esiti positivi riferiti senza dati: poco adatti al dialogo sul singolo caso); **P02** (esito narrato; la soluzione «sposta la vittima» non è trasferibile).
+- **Candidati a casi di controllo a basso rischio:** **P30** (nessun segnale di rischio: il tema è il controllo degli adulti) e **P38** (G1).
+- **Casi di soglia (restano nel laboratorio):** P03 (possibile DNA, con invio sanitario avvenuto); P39 (rischio di autolesionismo solo ipotetico).
