@@ -31,7 +31,9 @@
 
 		return Math.min(50, columns * rows);
 	});
-	const pageCount = computed(() => Math.max(1, Math.ceil(total.value / pageSize.value)));
+	const pageCount = computed(() =>
+		Math.max(1, Math.ceil(total.value / pageSize.value)),
+	);
 	const sortBy = ref<'title' | 'createdAt'>('title');
 	const sortOrder = ref<'asc' | 'desc'>('asc');
 	const isLoading = ref(false);
@@ -42,7 +44,9 @@
 		if (sortBy.value === 'title') {
 			return sortOrder.value === 'asc' ? 'Titolo A-Z' : 'Titolo Z-A';
 		}
-		return sortOrder.value === 'asc' ? 'Data meno recente' : 'Data più recente';
+		return sortOrder.value === 'asc'
+			? 'Data meno recente'
+			: 'Data più recente';
 	});
 
 	const sortOptions = [
@@ -105,14 +109,19 @@
 					'Database non disponibile: visualizzati i dati dimostrativi.';
 			} else {
 				errorMessage.value =
-					error instanceof Error ? error.message : 'Impossibile caricare le risorse.';
+					error instanceof Error
+						? error.message
+						: 'Impossibile caricare le risorse.';
 			}
 		} finally {
 			isLoading.value = false;
 		}
 	}
 
-	function applySort(nextSortBy: 'title' | 'createdAt', nextSortOrder: 'asc' | 'desc') {
+	function applySort(
+		nextSortBy: 'title' | 'createdAt',
+		nextSortOrder: 'asc' | 'desc',
+	) {
 		sortBy.value = nextSortBy;
 		sortOrder.value = nextSortOrder;
 		loadResources(1);
@@ -151,7 +160,7 @@
 
 	watch([search, dateFrom, dateTo], () => {
 		if (filterTimer) clearTimeout(filterTimer);
-			filterTimer = setTimeout(() => loadResources(1), 300);
+		filterTimer = setTimeout(() => loadResources(1), 300);
 	});
 
 	watch(pageSize, (nextPageSize, previousPageSize) => {
@@ -225,7 +234,9 @@
 						:active="option.label === sortLabel"
 						@click="applySort(option.sortBy, option.sortOrder)"
 					>
-						<v-list-item-title>{{ option.label }}</v-list-item-title>
+						<v-list-item-title>{{
+							option.label
+						}}</v-list-item-title>
 					</v-list-item>
 				</v-list>
 			</v-menu>
@@ -236,66 +247,70 @@
 		</v-alert>
 
 		<div ref="resourceContentRef" class="resource-content-scroll">
-		<div v-if="!resources.length && isLoading" class="resources-state">
-			<v-progress-circular indeterminate color="primary" />
-			<span>Caricamento risorse...</span>
-		</div>
-		<div v-else-if="!resources.length" class="resources-state">
-			<v-icon size="40" color="primary">mdi-folder-search-outline</v-icon>
-			<strong>Nessuna risorsa trovata</strong>
-			<span>Prova a modificare il testo o l'intervallo di date.</span>
-		</div>
+			<div v-if="!resources.length && isLoading" class="resources-state">
+				<v-progress-circular indeterminate color="primary" />
+				<span>Caricamento risorse...</span>
+			</div>
+			<div v-else-if="!resources.length" class="resources-state">
+				<v-icon size="40" color="primary"
+					>mdi-folder-search-outline</v-icon
+				>
+				<strong>Nessuna risorsa trovata</strong>
+				<span>Prova a modificare il testo o l'intervallo di date.</span>
+			</div>
 
-		<div v-else class="resource-cards">
-			<article
-				v-for="resource in resources"
-				:key="resource.id"
-				class="resource-card"
-			>
-				<div class="card-top">
-					<v-icon color="error" size="32">mdi-file-pdf-box</v-icon>
-					<v-chip size="small" color="primary" variant="tonal">{{
-						kindLabel(resource.kind)
-					}}</v-chip>
-				</div>
-				<h2>{{ resource.title }}</h2>
-				<p class="resource-author">{{ resource.author }}</p>
-				<div class="resource-details">
-					<span
-						><v-icon size="16">mdi-calendar-outline</v-icon
-						>{{ formatDate(resource.createdAt) }}</span
-					>
-					<span
-						><v-icon size="16">mdi-folder-outline</v-icon
-						>{{ resource.folderPath || 'Risorse' }}</span
-					>
-					<span
-						><v-icon size="16">mdi-file-document-outline</v-icon
-						>{{ formatBytes(resource.sizeBytes) }}</span
-					>
-				</div>
-				<div class="resource-card-footer">
-					<v-btn
-						:href="resource.url"
-						:disabled="!resource.url"
-						variant="text"
-						color="primary"
-						append-icon="mdi-open-in-new"
-					>
-						Apri risorsa
-					</v-btn>
-				</div>
-			</article>
-		</div>
+			<div v-else class="resource-cards">
+				<article
+					v-for="resource in resources"
+					:key="resource.id"
+					class="resource-card"
+				>
+					<div class="card-top">
+						<v-icon color="error" size="32"
+							>mdi-file-pdf-box</v-icon
+						>
+						<v-chip size="small" color="primary" variant="tonal">{{
+							kindLabel(resource.kind)
+						}}</v-chip>
+					</div>
+					<h2>{{ resource.title }}</h2>
+					<p class="resource-author">{{ resource.author }}</p>
+					<div class="resource-details">
+						<span
+							><v-icon size="16">mdi-calendar-outline</v-icon
+							>{{ formatDate(resource.createdAt) }}</span
+						>
+						<span
+							><v-icon size="16">mdi-folder-outline</v-icon
+							>{{ resource.folderPath || 'Risorse' }}</span
+						>
+						<span
+							><v-icon size="16">mdi-file-document-outline</v-icon
+							>{{ formatBytes(resource.sizeBytes) }}</span
+						>
+					</div>
+					<div class="resource-card-footer">
+						<v-btn
+							:href="resource.url"
+							:disabled="!resource.url"
+							variant="text"
+							color="primary"
+							append-icon="mdi-open-in-new"
+						>
+							Apri risorsa
+						</v-btn>
+					</div>
+				</article>
+			</div>
 
-		<div class="load-more-state" aria-live="polite">
-			<v-progress-circular
-				v-if="isLoading"
-				indeterminate
-				size="24"
-				color="primary"
-			/>
-		</div>
+			<div class="load-more-state" aria-live="polite">
+				<v-progress-circular
+					v-if="isLoading"
+					indeterminate
+					size="24"
+					color="primary"
+				/>
+			</div>
 		</div>
 
 		<div v-if="pageCount > 1" class="resources-pagination">
@@ -456,5 +471,4 @@
 			width: 100%;
 		}
 	}
-
 </style>

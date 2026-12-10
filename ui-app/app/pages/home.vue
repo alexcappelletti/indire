@@ -17,12 +17,14 @@
 				<div>
 					<p class="eyebrow">PIATTAFORMA INDIRE</p>
 					<h1>
-						Benvenuto{{ authUser?.name ? `, ${authUser.name}` : '' }}
+						Benvenuto{{
+							authUser?.name ? `, ${authUser.name}` : ''
+						}}
 					</h1>
 					<p>
 						Questa è la tua area docente. Continua il percorso di
-						riflessione sul disagio giovanile e trova rapidamente gli
-						strumenti per accompagnare i tuoi studenti.
+						riflessione sul disagio giovanile e trova rapidamente
+						gli strumenti per accompagnare i tuoi studenti.
 					</p>
 				</div>
 			</div>

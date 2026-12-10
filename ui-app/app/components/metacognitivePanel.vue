@@ -82,7 +82,9 @@
 								Sintesi provvisoria della tua riflessione
 							</h3>
 						</v-card-title>
-						<v-card-text>{{ summary?.text || 'Nessuna sintesi disponibile.' }}</v-card-text>
+						<v-card-text>{{
+							summary?.text || 'Nessuna sintesi disponibile.'
+						}}</v-card-text>
 					</v-card>
 				</v-col>
 
@@ -103,8 +105,14 @@
 						:class="item.state"
 						color="transparent"
 					>
-						<v-avatar class="status-icon" size="29" color="transparent">
-							<v-icon v-if="item.state === 'completed'" size="19">mdi-check</v-icon>
+						<v-avatar
+							class="status-icon"
+							size="29"
+							color="transparent"
+						>
+							<v-icon v-if="item.state === 'completed'" size="19"
+								>mdi-check</v-icon
+							>
 							<span v-else-if="item.state === 'question'">?</span>
 						</v-avatar>
 						<v-card-text class="overview-copy">
@@ -112,7 +120,6 @@
 							<span>{{ item.detail }}</span>
 						</v-card-text>
 					</v-sheet>
-					
 				</v-col>
 			</v-row>
 		</v-card-text>

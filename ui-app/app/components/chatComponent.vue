@@ -6,50 +6,67 @@
 	import { useAppStore } from '@/stores/appStore';
 	import type { MessageResponse } from '#shared/types/api';
 	import type { ConversationMessage } from '#shared/types/conversation';
-	import {conversationMessagesMock} from '#shared/mocks/conversationMock';
+	import { conversationMessagesMock } from '#shared/mocks/conversationMock';
 
 	definePageMeta({ layout: 'main-layout' });
 
 	const draft = ref('');
 	const isTyping = ref(false);
+	const isClearing = ref(false);
 	const conversationId = ref<string>();
 	const appStore = useAppStore();
 	const { authUser, referenceFiles } = storeToRefs(appStore);
 
 	const messagesArea = ref<{ $el?: HTMLElement } | HTMLElement | null>(null);
 	const messages = ref<ConversationMessage[]>(conversationMessagesMock);
-	
 
 	function renderMarkdown(text: string) {
-		const citationPattern = new RegExp('\\uE200filecite\\uE202([^\\uE201]+)\\uE201', 'g');
-		const citationSeparator = String.fromCodePoint(0xE202);
-		const normalizedText = text.replace(citationPattern, (_match, ids: string) => {
-			const filenames = ids
-				.split(citationSeparator)
-				.map((id) => Number(id.match(/file(\d+)$/)?.[1]))
-				.filter((index) => Number.isInteger(index))
-				.map((index) => referenceFiles.value[index]?.filename)
-				.filter((filename): filename is string => Boolean(filename));
+		const citationPattern = new RegExp(
+			'\\uE200filecite\\uE202([^\\uE201]+)\\uE201',
+			'g',
+		);
+		const citationSeparator = String.fromCodePoint(0xe202);
+		const normalizedText = text.replace(
+			citationPattern,
+			(_match, ids: string) => {
+				const filenames = ids
+					.split(citationSeparator)
+					.map((id) => Number(id.match(/file(\d+)$/)?.[1]))
+					.filter((index) => Number.isInteger(index))
+					.map((index) => referenceFiles.value[index]?.filename)
+					.filter((filename): filename is string =>
+						Boolean(filename),
+					);
 
-			return filenames.length ? ` (${filenames.join(', ')})` : '';
-		});
+				return filenames.length ? ` (${filenames.join(', ')})` : '';
+			},
+		);
 
-		return DOMPurify.sanitize(marked.parse(normalizedText, { async: false }));
+		return DOMPurify.sanitize(
+			marked.parse(normalizedText, { async: false }),
+		);
 	}
 
 	function renderMarkdownLegacy(text: string) {
-		const normalizedText = text.replace(/filecite([^]+)/g, (_match, ids: string) => {
-			const filenames = ids
-				.split('')
-				.map((id) => Number(id.match(/file(\d+)$/)?.[1]))
-				.filter((index) => Number.isInteger(index))
-				.map((index) => referenceFiles.value[index]?.filename)
-				.filter((filename): filename is string => Boolean(filename));
+		const normalizedText = text.replace(
+			/filecite([^]+)/g,
+			(_match, ids: string) => {
+				const filenames = ids
+					.split('')
+					.map((id) => Number(id.match(/file(\d+)$/)?.[1]))
+					.filter((index) => Number.isInteger(index))
+					.map((index) => referenceFiles.value[index]?.filename)
+					.filter((filename): filename is string =>
+						Boolean(filename),
+					);
 
-			return filenames.length ? ` (${filenames.join(', ')})` : '';
-		});
+				return filenames.length ? ` (${filenames.join(', ')})` : '';
+			},
+		);
 
-		return DOMPurify.sanitize(marked.parse(normalizedText, { async: false }));
+		return DOMPurify.sanitize(
+			marked.parse(normalizedText, { async: false }),
+		);
 	}
 
 	function formatMessageTime(value: string) {
@@ -57,7 +74,10 @@
 		const date = new Date(value);
 		return Number.isNaN(date.getTime())
 			? value
-			: date.toLocaleTimeString('it-IT', { hour: '2-digit', minute: '2-digit' });
+			: date.toLocaleTimeString('it-IT', {
+					hour: '2-digit',
+					minute: '2-digit',
+				});
 	}
 
 	async function sendMessage() {
@@ -91,16 +111,26 @@
 	}
 
 	async function clearConversation() {
-		messages.value = [];
-		conversationId.value = undefined;
-		isTyping.value = false;
-		appStore.clearConversationMessages();
+		if (isTyping.value || isClearing.value) return;
+
+		isClearing.value = true;
 
 		try {
 			await $fetch('/api/messages', { method: 'DELETE' });
 		} catch (error) {
-			console.error('Impossibile cancellare la conversazione sul server', error);
+			console.error(
+				'Impossibile cancellare la conversazione sul server',
+				error,
+			);
+			isClearing.value = false;
+			return;
 		}
+
+		messages.value = [];
+		conversationId.value = undefined;
+		isTyping.value = false;
+		appStore.clearConversationMessages();
+		isClearing.value = false;
 	}
 
 	async function scrollMessagesToBottom() {
@@ -153,6 +183,7 @@
 				icon="mdi-delete-sweep-outline"
 				aria-label="Cancella conversazione"
 				title="Cancella conversazione"
+				:disabled="isTyping || isClearing"
 				@click="clearConversation"
 			/>
 		</v-card-title>
@@ -173,8 +204,13 @@
 					<v-icon size="38">mdi-robot-outline</v-icon>
 				</v-avatar>
 				<v-sheet class="message-bubble" color="transparent">
-					<div v-if="message.role === 'agent'" class="markdown-body" v-html="renderMarkdown(message.text)" />
-					<span v-else
+					<div
+						v-if="message.role === 'agent'"
+						class="markdown-body"
+						v-html="renderMarkdown(message.text)"
+					/>
+					<span
+						v-else
 						v-for="(line, lineIndex) in message.text.split('\n')"
 						:key="lineIndex"
 						>{{ line
@@ -231,6 +267,7 @@
 				:rows="1"
 				:max-rows="4"
 				hide-details
+				@keydown.enter.exact.prevent="sendMessage"
 			/>
 			<v-btn
 				type="submit"
