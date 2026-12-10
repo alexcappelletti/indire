@@ -7,7 +7,6 @@
 
 	const route = useRoute();
 	const appStore = useAppStore();
-	const appConfig = useAppConfig();
 
 	function isActive(path: string) {
 		return route.path === path;
@@ -52,10 +51,6 @@
 						</div>
 						<div class="brand-subtitle">
 							Assistenza metacognitiva per docenti
-							<span class="app-version">
-								v{{ appConfig.appVersion }} ·
-								{{ appConfig.buildLabel }}
-							</span>
 						</div>
 					</div>
 				</NuxtLink>
@@ -158,21 +153,6 @@
 		color: #183274;
 		font-size: 13px;
 		font-weight: 600;
-	}
-
-	.app-version {
-		display: inline-flex;
-		align-items: center;
-		margin-left: 9px;
-		padding: 2px 7px;
-		border: 1px solid #cbd8f5;
-		border-radius: 999px;
-		background: #f0f4ff;
-		color: #3154a0;
-		font-size: 10px;
-		font-weight: 700;
-		line-height: 1.2;
-		vertical-align: middle;
 	}
 
 	.main-nav {
