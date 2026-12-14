@@ -91,6 +91,12 @@ export async function createAgentMessage(
 	const tools = config.agentVectorStoreId
 		? [{ type: 'file_search' as const, vector_store_ids: [config.agentVectorStoreId] }]
 		: undefined;
+	const jsonOutputInstruction = [
+		'La risposta deve essere restituita esclusivamente come JSON valido.',
+		'Usa esattamente le proprietà chat-content, mc-path e short-reflexion.',
+		'La proprietà mc-path.current-step-idx deve essere un intero da 1 a 8.',
+		'Non aggiungere testo fuori dall\'oggetto JSON.',
+	].join(' ');
 
 
 	console.log('reg_promt', JSON.stringify(req_prompt))
@@ -100,6 +106,7 @@ export async function createAgentMessage(
 		model: config.agentModel,
 		conversation: conversationId,
 		store: true,
+		instructions: jsonOutputInstruction,
 		// instructions:
 		// 	instructions ||
 		// 		'Sei un agente riflessivo. Rispondi in italiano e accompagna l\'utente con domande utili e rispettose.',
