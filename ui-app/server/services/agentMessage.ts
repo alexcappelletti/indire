@@ -94,10 +94,12 @@ export async function createAgentMessage(
 		input.userId,
 		input.conversationId,
 	);
-	const instructions = config.agentPrompt ||
-		[config.agentSystemPrompt, config.agentSkillPrompt]
-			.filter(Boolean)
-			.join('\n\n');
+	const instructions = [
+		config.agentSystemPrompt,
+		config.agentPrompt,
+	]
+		.filter(Boolean)
+		.join('\n\n');
 	const structuredOutputInstruction = [
 		instructions,
 		'Restituisci la risposta esclusivamente come JSON valido secondo lo schema richiesto.',
