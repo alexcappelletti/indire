@@ -20,11 +20,20 @@ export type ReferenceFile = {
 	highlight: string;
 };
 
+export type StructuredAgentResponse = {
+	'chat-content': string;
+	'mc-path': {
+		'current-step-id': number;
+	};
+	'short-reflexion': string;
+};
+
 export type MessageResponse = {
 	message: ConversationMessage;
 	conversationId: string;
 	responseId: string;
 	referenceFiles: ReferenceFile[];
+	structuredResponse: StructuredAgentResponse;
 };
 
 export type ResourcesResponse = {

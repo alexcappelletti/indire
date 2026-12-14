@@ -50,6 +50,8 @@ export function deriveMetacognitivePath(path: MetacognitivePath): MetacognitiveP
 			state: 'question',
 		},
 	];
+	const isEmptyPath =
+		!path.summary.text.trim() && completedSteps === 0 && !currentStep;
 
 	return {
 		...path,
@@ -59,6 +61,6 @@ export function deriveMetacognitivePath(path: MetacognitivePath): MetacognitiveP
 			stepsToExplore,
 			currentStepState: currentStep?.state ?? 'upcoming',
 		},
-		overview,
+		overview: isEmptyPath ? [] : overview,
 	};
 }

@@ -98,6 +98,12 @@
 			conversationId.value = response.conversationId;
 			messages.value.push(response.message);
 			appStore.setReferenceFiles(response.referenceFiles);
+			appStore.setReflectionSummary(
+				response.structuredResponse['short-reflexion'],
+			);
+			appStore.setCurrentMetacognitiveStep(
+				response.structuredResponse['mc-path']['current-step-id'],
+			);
 			appStore.addConversationMessage(response.message);
 		} catch (error: any) {
 			messages.value.push({
@@ -130,6 +136,7 @@
 		conversationId.value = undefined;
 		isTyping.value = false;
 		appStore.clearConversationMessages();
+		appStore.resetMetacognitivePath();
 		isClearing.value = false;
 	}
 

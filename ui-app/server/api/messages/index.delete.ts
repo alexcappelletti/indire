@@ -2,6 +2,7 @@ import OpenAI from 'openai';
 import { readSession } from '../../utils/auth-session';
 import { ensureMongoConnection } from '../../utils/mongoClient';
 import { AgentConversationModel } from '../../models/agentConversation';
+import { UserMetacognitivePathModel } from '../../models/userMetacognitivePath';
 
 export default defineEventHandler(async (event) => {
 	const session = readSession(event);
@@ -39,6 +40,30 @@ export default defineEventHandler(async (event) => {
 	}
 
 	await AgentConversationModel.deleteOne({ userId: session.sub });
+
+	const storedPath = await UserMetacognitivePathModel.findOne({
+		userId: session.sub,
+	}).lean();
+	if (storedPath?.path) {
+		const resetSteps = storedPath.path.steps.map((step) => ({
+			...step,
+			state: 'upcoming',
+		}));
+		await UserMetacognitivePathModel.updateOne(
+			{ userId: session.sub },
+			{
+				$set: {
+					'path.steps': resetSteps,
+					'path.progress.completedSteps': 0,
+					'path.progress.stepsToExplore': resetSteps.length,
+					'path.progress.currentStepState': 'upcoming',
+					'path.progress.openQuestion': '',
+					'path.summary': { text: '', updatedAt: '' },
+					'path.overview': [],
+				},
+			},
+		);
+	}
 
 	return {
 		success: true,

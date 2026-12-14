@@ -4,6 +4,7 @@ import { metacognitivePathMock } from '#shared/mocks/learningMock';
 import { deriveMetacognitivePath } from '#shared/utils/metacognition';
 import { METACOGNITIVE_PATH_SEED_VERSION } from '#shared/constants/metacognition';
 import { UserMetacognitivePathModel } from '../models/userMetacognitivePath';
+import { AgentConversationModel } from '../models/agentConversation';
 import { ensureMongoConnection } from '../utils/mongoClient';
 
 export async function getOrCreateUserMetacognitivePath(
@@ -28,6 +29,24 @@ export async function getOrCreateUserMetacognitivePath(
 		}
 	}
 	if (existing) {
+		const activeConversation = await AgentConversationModel.exists({ userId });
+		if (!activeConversation) {
+			const path = deriveMetacognitivePath(
+				structuredClone(metacognitivePathMock),
+			);
+			await UserMetacognitivePathModel.updateOne(
+				{ userId },
+				{
+					$set: {
+						path,
+						seedVersion: METACOGNITIVE_PATH_SEED_VERSION,
+					},
+				},
+			);
+
+			return { userId: existing.userId, path };
+		}
+
 		if (existing.seedVersion !== METACOGNITIVE_PATH_SEED_VERSION) {
 			const path = deriveMetacognitivePath(
 				structuredClone(metacognitivePathMock),
