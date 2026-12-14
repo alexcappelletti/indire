@@ -8,6 +8,11 @@
 	const steps = computed(() => path.value?.steps ?? []);
 	const summary = computed(() => path.value?.summary);
 	const overview = computed(() => path.value?.overview ?? []);
+	const isPathStarted = computed(
+		() =>
+			steps.value.some((step) => step.state !== 'upcoming') ||
+			Boolean(summary.value?.text.trim()),
+	);
 </script>
 
 <template>
@@ -35,7 +40,18 @@
 		</v-card-title>
 
 		<v-card-text class="panel-content">
-			<v-row no-gutters>
+			<v-alert
+				v-if="!isPathStarted"
+				class="path-not-started"
+				border="start"
+				color="info"
+				icon="mdi-information-outline"
+				variant="tonal"
+			>
+				<strong>Il percorso non è ancora iniziato.</strong>
+				Invia il primo messaggio all’agente per avviare la riflessione.
+			</v-alert>
+			<v-row v-else no-gutters>
 				<v-col cols="12" lg="6" class="reasoning-map">
 					<v-sheet class="section-title-row" color="transparent">
 						<h3 id="map-title">
@@ -82,7 +98,9 @@
 								Sintesi provvisoria della tua riflessione
 							</h3>
 						</v-card-title>
-						<v-card-text>{{ summary?.text || 'Nessuna sintesi disponibile.' }}</v-card-text>
+						<v-card-text>{{
+							summary?.text || 'Nessuna sintesi disponibile.'
+						}}</v-card-text>
 					</v-card>
 				</v-col>
 
@@ -103,8 +121,14 @@
 						:class="item.state"
 						color="transparent"
 					>
-						<v-avatar class="status-icon" size="29" color="transparent">
-							<v-icon v-if="item.state === 'completed'" size="19">mdi-check</v-icon>
+						<v-avatar
+							class="status-icon"
+							size="29"
+							color="transparent"
+						>
+							<v-icon v-if="item.state === 'completed'" size="19"
+								>mdi-check</v-icon
+							>
 							<span v-else-if="item.state === 'question'">?</span>
 						</v-avatar>
 						<v-card-text class="overview-copy">
@@ -112,7 +136,6 @@
 							<span>{{ item.detail }}</span>
 						</v-card-text>
 					</v-sheet>
-					
 				</v-col>
 			</v-row>
 		</v-card-text>

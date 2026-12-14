@@ -16,7 +16,9 @@
 		if (appStore.authUser) return;
 
 		try {
-			const session = await $fetch<{ user: AuthUser | null }>('/api/auth/me');
+			const session = await $fetch<{ user: AuthUser | null }>(
+				'/api/auth/me',
+			);
 			if (session.user) {
 				appStore.setAuthUser(session.user);
 				await appStore.loadUserMetacognitivePath();

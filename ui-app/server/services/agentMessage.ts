@@ -1,9 +1,15 @@
 import OpenAI from 'openai';
+import { zodTextFormat } from 'openai/helpers/zod';
+import { z } from 'zod';
 import type { H3Event } from 'h3';
 import type { ConversationMessage } from '#shared/types/conversation';
-import type { ReferenceFile } from '#shared/types/api';
+import type {
+	ReferenceFile,
+	StructuredAgentResponse,
+} from '#shared/types/api';
 import { AgentConversationModel } from '../models/agentConversation';
 import { ResourceModel } from '../models/resource';
+import { UserMetacognitivePathModel } from '../models/userMetacognitivePath';
 import { ensureMongoConnection } from '../utils/mongoClient';
 
 type CreateMessageInput = {
@@ -17,7 +23,16 @@ type AgentMessageResult = {
 	conversationId: string;
 	responseId: string;
 	referenceFiles: ReferenceFile[];
+	structuredResponse: StructuredAgentResponse;
 };
+
+const SocraticResponseSchema = z.object({
+	'chat-content': z.string(),
+	'mc-path': z.object({
+		'current-step-id': z.number().int().min(1).max(8),
+	}),
+	'short-reflexion': z.string(),
+});
 
 function getAgentClient(event: H3Event) {
 	const config = useRuntimeConfig(event);
@@ -79,50 +94,129 @@ export async function createAgentMessage(
 		input.userId,
 		input.conversationId,
 	);
-	const req_prompt = config.agentPromptId
+	const instructions = [
+		config.agentSystemPrompt,
+		config.agentPrompt,
+	]
+		.filter(Boolean)
+		.join('\n\n');
+	const structuredOutputInstruction = [
+		instructions,
+		'Restituisci la risposta esclusivamente come JSON valido secondo lo schema richiesto.',
+		'Non aggiungere testo fuori dall\'oggetto JSON.',
+	].filter(Boolean).join('\n\n');
+	const fileSearchTool = config.agentVectorStoreId
 		? {
-			id: config.agentPromptId, 
-			version: '4',
+			type: 'file_search' as const,
+			vector_store_ids: [config.agentVectorStoreId],
 		}
 		: undefined;
-	// const instructions = [config.agentSystemPrompt, config.agentSkillPrompt]
-	// 	.filter(Boolean)
-	// 	.join('\n\n');
-	const tools = config.agentVectorStoreId
-		? [{ type: 'file_search' as const, vector_store_ids: [config.agentVectorStoreId] }]
+	const skillTool = config.agentSkillId
+		? {
+			type: 'shell' as const,
+			environment: {
+				type: 'container_auto' as const,
+				skills: [
+					{
+						type: 'skill_reference' as const,
+						skill_id: config.agentSkillId,
+						...(config.agentSkillVersion
+							? { version: config.agentSkillVersion }
+							: {}),
+					},
+				],
+			},
+		}
 		: undefined;
-	const jsonOutputInstruction = [
-		'La risposta deve essere restituita esclusivamente come JSON valido.',
-		'Usa esattamente le proprietà chat-content, mc-path e short-reflexion.',
-		'La proprietà mc-path.current-step-idx deve essere un intero da 1 a 8.',
-		'Non aggiungere testo fuori dall\'oggetto JSON.',
-	].join(' ');
+	const tools = [fileSearchTool, skillTool].filter(
+		(tool): tool is NonNullable<typeof tool> => Boolean(tool),
+	);
 
-
-	console.log('reg_promt', JSON.stringify(req_prompt))
-	console.log("tools", JSON.stringify(tools));
+	console.log('[agent] response configuration', JSON.stringify({
+		vectorStoreId: config.agentVectorStoreId,
+		skillId: config.agentSkillId,
+		skillVersion: config.agentSkillVersion,
+		hasInstructions: Boolean(instructions),
+	}));
 		
-	const response = await client.responses.create({
+	const response = await client.responses.parse({
 		model: config.agentModel,
 		conversation: conversationId,
 		store: true,
-		instructions: jsonOutputInstruction,
 		// instructions:
 		// 	instructions ||
 		// 		'Sei un agente riflessivo. Rispondi in italiano e accompagna l\'utente con domande utili e rispettose.',
 		prompt: req_prompt,
 		input: [{ role: 'user', content: input.message }],
-		tools,
+		tools: tools.length ? tools : undefined,
 		include: ['file_search_call.results'],
+		text: {
+			format: zodTextFormat(
+				SocraticResponseSchema,
+				'socratic_agent_response',
+			),
+		},
 	});
 
-	const text = response.output_text?.trim();
+	const parsedResponse = response.output_parsed;
+	if (!parsedResponse) {
+		throw createError({
+			statusCode: 502,
+			statusMessage: 'OpenAI ha restituito una risposta non strutturata o rifiutata',
+		});
+	}
+
+	const text = parsedResponse['chat-content'].trim();
+	const shortReflexion = parsedResponse['short-reflexion'].trim();
+	const currentStepId = parsedResponse['mc-path']['current-step-id'];
 	if (!text) {
 		throw createError({
 			statusCode: 502,
 			statusMessage: 'OpenAI ha restituito una risposta vuota',
 		});
 	}
+
+	const storedPath = await UserMetacognitivePathModel.findOne({
+		userId: input.userId,
+	}).lean();
+	const pathSteps = storedPath?.path.steps ?? [];
+	const boundedStepId = Math.min(
+		Math.max(currentStepId, 1),
+		pathSteps.length || currentStepId,
+	);
+	const completedSteps = Math.max(boundedStepId - 1, 0);
+	const updatedSteps = pathSteps.map((step) => ({
+		...step,
+		state:
+			step.number < boundedStepId
+				? 'completed'
+				: step.number === boundedStepId
+					? 'current'
+					: 'upcoming',
+	}));
+
+	await UserMetacognitivePathModel.updateOne(
+		{ userId: input.userId },
+		{
+			$set: {
+				'path.summary': {
+					text: shortReflexion,
+					updatedAt: new Date().toISOString(),
+				},
+				...(updatedSteps.length
+					? {
+						'path.steps': updatedSteps,
+						'path.progress.completedSteps': completedSteps,
+						'path.progress.stepsToExplore': Math.max(
+							updatedSteps.length - completedSteps,
+							0,
+						),
+						'path.progress.currentStepState': 'current',
+					}
+					: {}),
+			},
+		},
+	);
 
 	type SearchResult = {
 		filename?: string;
@@ -236,5 +330,6 @@ export async function createAgentMessage(
 		conversationId,
 		responseId: response.id,
 		referenceFiles,
+		structuredResponse: parsedResponse,
 	};
 }

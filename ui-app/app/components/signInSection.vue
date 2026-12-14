@@ -44,8 +44,11 @@
 			await navigateTo('/home');
 		} catch (error) {
 			errorMessage.value =
-				(error as { data?: { statusMessage?: string } })?.data?.statusMessage ||
-				(error instanceof Error ? error.message : 'Accesso Google non riuscito.');
+				(error as { data?: { statusMessage?: string } })?.data
+					?.statusMessage ||
+				(error instanceof Error
+					? error.message
+					: 'Accesso Google non riuscito.');
 		} finally {
 			isLoading.value = false;
 		}

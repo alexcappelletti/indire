@@ -9,9 +9,9 @@ import type {
 import { deriveMetacognitivePath } from '../utils/metacognition.ts';
 
 export const learningPathMock: LearningStep[] = [
-	{ number: 1, title: 'Osservare i segnali', mapLabel: 'Osservare\ni segnali', state: 'completed' },
-	{ number: 2, title: 'Organizzare le informazioni', mapLabel: 'Organizzare\nle informazioni', state: 'completed' },
-	{ number: 3, title: 'Formulare ipotesi educative', mapLabel: 'Formulare\nipotesi\neducative', state: 'current' },
+	{ number: 1, title: 'Osservare i segnali', mapLabel: 'Osservare\ni segnali', state: 'upcoming' },
+	{ number: 2, title: 'Organizzare le informazioni', mapLabel: 'Organizzare\nle informazioni', state: 'upcoming' },
+	{ number: 3, title: 'Formulare ipotesi educative', mapLabel: 'Formulare\nipotesi\neducative', state: 'upcoming' },
 	{ number: 4, title: 'Confrontare interpretazioni', mapLabel: 'Confrontare\ninterpretazioni', state: 'upcoming' },
 	{ number: 5, title: 'Condividere e coinvolgere', mapLabel: 'Condividere\ne coinvolgere', state: 'upcoming' },
 	{ number: 6, title: 'Orientare alla rete', mapLabel: 'Orientare\nalla rete', state: 'upcoming' },
@@ -20,20 +20,16 @@ export const learningPathMock: LearningStep[] = [
 ];
 
 export const reflectionSummaryMock: ReflectionSummary = {
-	text: "Hai osservato più segnali (isolamento, assenze) e formulato un'ipotesi di disagio, considerando anche l'ipotesi alternativa di un cambiamento fisiologico. Stai ampliando la raccolta di elementi per il confronto.",
-	updatedAt: '2026-11-17T10:28:00.000Z',
+	text: '',
+	updatedAt: '',
 };
 
 export const metacognitiveProgressMock: MetacognitiveProgress = {
-	openQuestion: 'Quali ulteriori evidenze, scolastiche o relazionali, possono aiutarti a discriminare tra le ipotesi?',
-	currentStepState: 'current',
+	openQuestion: '',
+	currentStepState: 'upcoming',
 };
 
-export const overviewItemsMock: MetacognitiveOverviewItem[] = [
-	{ label: 'Dimensioni esplorate: 3', detail: '(osservazione, organizzazione, ipotesi)', state: 'completed' },
-	{ label: 'Da approfondire: 2', detail: '(condivisione, rete)', state: 'pending' },
-	{ label: 'Domanda ancora aperta', detail: metacognitiveProgressMock.openQuestion, state: 'question' },
-];
+export const overviewItemsMock: MetacognitiveOverviewItem[] = [];
 
 export const metacognitivePathMock: MetacognitivePath = deriveMetacognitivePath({
 	steps: learningPathMock,

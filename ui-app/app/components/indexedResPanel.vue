@@ -33,9 +33,18 @@
 		</v-card-title>
 
 		<v-card-text class="resources-list">
-			<v-sheet v-if="!resources.length" class="empty-resources" color="transparent">
-				<v-icon size="28" color="#8b9abb">mdi-file-search-outline</v-icon>
-				<span>Le risorse citate appariranno dopo la prima risposta dell’agente.</span>
+			<v-sheet
+				v-if="!resources.length"
+				class="empty-resources"
+				color="transparent"
+			>
+				<v-icon size="28" color="#8b9abb"
+					>mdi-file-search-outline</v-icon
+				>
+				<span
+					>Le risorse citate appariranno dopo la prima risposta
+					dell’agente.</span
+				>
 			</v-sheet>
 			<v-sheet
 				v-for="resource in resources"
@@ -77,8 +86,6 @@
 				</v-btn>
 			</v-sheet>
 		</v-card-text>
-
-		
 	</v-card>
 </template>
 
