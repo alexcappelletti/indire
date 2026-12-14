@@ -97,6 +97,9 @@ export async function createAgentMessage(
 	const instructions = [
 		config.agentSystemPrompt,
 		config.agentPrompt,
+		config.agentVectorStoreId
+			? 'Quando la risposta richiede contenuti della piattaforma, devi usare File Search in questo turno. Non basarti soltanto sul contesto dei turni precedenti: cerca nuovamente i materiali pertinenti e usa i risultati per fondare la risposta.'
+			: '',
 	]
 		.filter(Boolean)
 		.join('\n\n');
@@ -295,11 +298,35 @@ export async function createAgentMessage(
 		}
 	});
 
+	const storedConversation = await AgentConversationModel.findOne({
+		userId: input.userId,
+	}).lean();
+	const previousReferenceFiles = (storedConversation?.referenceFiles ?? []) as ReferenceFile[];
+	const mergedReferenceFiles = [...previousReferenceFiles, ...referenceFiles]
+		.reduce<ReferenceFile[]>((files, file) => {
+			const existing = files.find((item) => item.filename === file.filename);
+			if (!existing) {
+				files.push({ ...file });
+				return files;
+			}
+
+			if (file.relevance > existing.relevance) {
+				existing.relevance = file.relevance;
+			}
+			if (file.title && !existing.title) existing.title = file.title;
+			if (file.highlight && file.highlight.length > existing.highlight.length) {
+				existing.highlight = file.highlight;
+			}
+			return files;
+		}, [])
+		.sort((a, b) => b.relevance - a.relevance);
+
 	console.log('[agent] reference files found', {
 		responseId: response.id,
 		conversationId,
-		count: referenceFiles.length,
-		files: referenceFiles.map((file, index) => ({
+		currentCount: referenceFiles.length,
+		count: mergedReferenceFiles.length,
+		files: mergedReferenceFiles.map((file, index) => ({
 			index,
 			filename: file.filename,
 			title: file.title,
@@ -313,6 +340,7 @@ export async function createAgentMessage(
 			$set: {
 				conversationId,
 				lastResponseId: response.id,
+				referenceFiles: mergedReferenceFiles,
 			},
 		},
 		{ upsert: true },
@@ -326,7 +354,7 @@ export async function createAgentMessage(
 		},
 		conversationId,
 		responseId: response.id,
-		referenceFiles,
+		referenceFiles: mergedReferenceFiles,
 		structuredResponse: parsedResponse,
 	};
 }
