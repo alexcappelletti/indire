@@ -100,18 +100,20 @@ export async function createAgentMessage(
 		config.agentVectorStoreId
 			? 'Quando la risposta richiede contenuti della piattaforma, devi usare File Search in questo turno. Non basarti soltanto sul contesto dei turni precedenti: cerca nuovamente i materiali pertinenti e usa i risultati per fondare la risposta.'
 			: '',
+		'Restituisci la risposta esclusivamente come JSON valido secondo lo schema richiesto.',
+		'Non aggiungere testo fuori dall\'oggetto JSON.',
 	]
 		.filter(Boolean)
 		.join('\n\n');
-	const structuredOutputInstruction = [
-		instructions,
-		'Restituisci la risposta esclusivamente come JSON valido secondo lo schema richiesto.',
-		'Non aggiungere testo fuori dall\'oggetto JSON.',
-	].filter(Boolean).join('\n\n');
 	const fileSearchTool = config.agentVectorStoreId
 		? {
 			type: 'file_search' as const,
 			vector_store_ids: [config.agentVectorStoreId],
+			max_num_results: 5,
+			ranking_options: {
+				score_threshold: 0.55,
+			},
+
 		}
 		: undefined;
 	const skillTool = config.agentSkillId
@@ -146,7 +148,7 @@ export async function createAgentMessage(
 		model: config.agentModel,
 		conversation: conversationId,
 		store: true,
-		instructions: structuredOutputInstruction,
+		instructions: instructions,
 		input: [{ role: 'user', content: input.message }],
 		tools: tools.length ? tools : undefined,
 		include: ['file_search_call.results'],
